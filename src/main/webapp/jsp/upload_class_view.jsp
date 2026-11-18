@@ -193,6 +193,7 @@
                     </c:when>
                     <c:otherwise>
                         <input type="hidden" name="origin" value="${param.origin}"/>
+                        <input type="hidden" name="originClassroom" value="${param.originClassroom}">
                         <div class="col-auto">
                             <div class="btn-group">
                                 <button id="upload" type="submit" class="btn btn-primary">

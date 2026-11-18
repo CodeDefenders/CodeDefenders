@@ -161,6 +161,7 @@ public class ClassUploadManager extends HttpServlet {
         boolean disableAutomaticRedirect = false;
         // Data about page to automatically redirect to after a successful upload
         String origin = null;
+        String originClassroom = null;
 
         // Alias of the CUT
         String classAlias = null;
@@ -230,6 +231,9 @@ public class ClassUploadManager extends HttpServlet {
                     break;
                 case "origin":
                     origin = fieldValue;
+                    break;
+                case "originClassroom":
+                    originClassroom = fieldValue;
                     break;
                 default:
                     logger.warn("Unrecognized parameter {" + fieldName + ":" + fieldValue + "}");
@@ -585,9 +589,12 @@ public class ClassUploadManager extends HttpServlet {
         } else if (origin == null || origin.equalsIgnoreCase("null")) {
             logger.info("Redirecting to class upload page. Null origin");
             Redirect.redirectBack(request, response);
-        } else {
-            logger.info("Automatically redirecting to origin " + origin);
+        } else if (originClassroom == null || originClassroom.isEmpty()) {
+            logger.info("Automatically redirecting to origin (should be admin) {}", origin);
             response.sendRedirect(url.forPath(origin));
+        } else {
+            logger.info("Automatically redirecting to origin (should be classroom) {}?classroomUid={}", origin, originClassroom);
+            response.sendRedirect(url.forPath(origin) + "?classroomUid=" + originClassroom);
         }
     }
 
