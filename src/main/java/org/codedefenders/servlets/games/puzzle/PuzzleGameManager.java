@@ -272,7 +272,7 @@ public class PuzzleGameManager extends HttpServlet {
         switch (game.getType()) {
             case ATTACKER:
                 int playerId = playerRepository.getPlayerIdForUserAndGame(login.getUserId(), game.getId());
-                if (gameManagingUtils.checkForOpenEquivalenceClaims(game, playerId, request)) {
+                if (gameManagingUtils.prepareOpenEquivDuels(game, playerId, request)) {
                     request.getRequestDispatcher(PUZZLE_GAME_EQUIVALENCE_VIEW_JSP).forward(request, response);
                 } else {
                     request.getRequestDispatcher(PUZZLE_GAME_ATTACKER_VIEW_JSP).forward(request, response);

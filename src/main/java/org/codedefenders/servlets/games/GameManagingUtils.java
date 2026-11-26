@@ -25,7 +25,6 @@ import java.nio.file.Path;
 import java.nio.file.Paths;
 import java.sql.Timestamp;
 import java.util.ArrayList;
-import java.util.Collection;
 import java.util.HashMap;
 import java.util.LinkedList;
 import java.util.List;
@@ -58,8 +57,6 @@ import org.codedefenders.game.Mutant;
 import org.codedefenders.game.Mutant.Equivalence;
 import org.codedefenders.game.Role;
 import org.codedefenders.game.Test;
-import org.codedefenders.game.highlighting.GHMutantDTO;
-import org.codedefenders.game.highlighting.GHTestDTO;
 import org.codedefenders.game.multiplayer.AbstractMultiplayerGame;
 import org.codedefenders.game.multiplayer.MeleeGame;
 import org.codedefenders.game.multiplayer.MultiplayerGame;
@@ -76,9 +73,6 @@ import org.codedefenders.notification.INotificationService;
 import org.codedefenders.notification.LiveFeedback;
 import org.codedefenders.notification.events.server.equivalence.EquivalenceDuelResultEvent;
 import org.codedefenders.notification.events.server.equivalence.EquivalenceDuelTriggeredEvent;
-import org.codedefenders.notification.events.server.highlighting.MutantAddedEvent;
-import org.codedefenders.notification.events.server.highlighting.MutantUpdatedEvent;
-import org.codedefenders.notification.events.server.highlighting.TestAddedEvent;
 import org.codedefenders.notification.events.server.mutant.MutantCompiledEvent;
 import org.codedefenders.notification.events.server.mutant.MutantDuplicateCheckedEvent;
 import org.codedefenders.notification.events.server.mutant.MutantSubmittedEvent;
@@ -1486,7 +1480,7 @@ public class GameManagingUtils implements IGameManagingUtils {
      * @param request The request to which to add the parameters
      * @return True, if such a mutant exist, false otherwise.
      */
-    public boolean checkForOpenEquivalenceClaims(AbstractGame game, int playerId, HttpServletRequest request) {
+    public boolean prepareOpenEquivDuels(AbstractGame game, int playerId, HttpServletRequest request) {
         for (Mutant mutant : game.getMutantsMarkedEquivalentPending()) {
             if (mutant.getPlayerId() == playerId) {
                 int defenderId = mutantRepo.getEquivalentDefenderId(mutant);
