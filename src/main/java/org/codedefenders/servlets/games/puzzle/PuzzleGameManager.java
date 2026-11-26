@@ -992,14 +992,6 @@ public class PuzzleGameManager extends HttpServlet {
             messages.add(I18n.marktr("Your mutant survived all tests! Now you need to prove it is not equivalent."));
             newMutant.setEquivalent(Mutant.Equivalence.PENDING_TEST);
             mutantRepo.updateMutant(newMutant);
-            //messages.clear();
-//
-            //game.setState(GameState.SOLVED);
-//
-            //GameSolvedEvent gse = new GameSolvedEvent();
-            //gse.setGameId(gameId);
-            //gse.setAttackPuzzle(true);
-            //notificationService.post(gse);
         }
         puzzleRepo.updatePuzzleGame(game);
         Redirect.redirectBack(request, response);
