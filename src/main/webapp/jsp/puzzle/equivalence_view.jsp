@@ -44,9 +44,10 @@
 
 <%
     PuzzleGame game = (PuzzleGame) request.getAttribute(REQUEST_ATTRIBUTE_PUZZLE_GAME);
+    Mutant equivMutantFromRequest = (Mutant)request.getAttribute("equivMutant");
     final Puzzle puzzle = game.getPuzzle();
     final GameClass cut = game.getCUT();
-    final Mutant equivMutant = game.getMutants().get(0);
+    final Mutant equivMutant = equivMutantFromRequest != null ? equivMutantFromRequest : game.getMutants().get(0);
     final String mutantClaimedMessage = "Mutant " + equivMutant.getId() + " automatically claimed equivalent";
     final boolean showTestAccordion = game.getLevel() == GameLevel.EASY || game.getState() == GameState.SOLVED;
     final int mutantLine = equivMutant.getLines().stream().min(Integer::compare).orElse(0);

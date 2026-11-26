@@ -49,6 +49,7 @@ import org.codedefenders.game.Test;
 import org.codedefenders.game.puzzle.Puzzle;
 import org.codedefenders.game.puzzle.PuzzleChapter;
 import org.codedefenders.game.puzzle.PuzzleGame;
+import org.codedefenders.game.puzzle.PuzzleType;
 import org.codedefenders.game.puzzle.solving.MutantSolvingStrategy;
 import org.codedefenders.game.puzzle.solving.TestSolvingStrategy;
 import org.codedefenders.model.Event;
@@ -66,6 +67,7 @@ import org.codedefenders.notification.events.server.test.TestSubmittedEvent;
 import org.codedefenders.notification.events.server.test.TestTestedMutantsEvent;
 import org.codedefenders.notification.events.server.test.TestValidatedEvent;
 import org.codedefenders.persistence.database.MutantRepository;
+import org.codedefenders.persistence.database.PlayerRepository;
 import org.codedefenders.persistence.database.PuzzleRepository;
 import org.codedefenders.persistence.database.TestRepository;
 import org.codedefenders.persistence.database.UserRepository;
@@ -184,6 +186,9 @@ public class PuzzleGameManager extends HttpServlet {
     @Inject
     private ValidationRepository validationRepository;
 
+    @Inject
+    private PlayerRepository playerRepository;
+
     @Override
     protected void service(HttpServletRequest request, HttpServletResponse response)
             throws ServletException, IOException {
@@ -266,7 +271,12 @@ public class PuzzleGameManager extends HttpServlet {
 
         switch (game.getType()) {
             case ATTACKER:
-                request.getRequestDispatcher(PUZZLE_GAME_ATTACKER_VIEW_JSP).forward(request, response);
+                int playerId = playerRepository.getPlayerIdForUserAndGame(login.getUserId(), game.getId());
+                if (gameManagingUtils.checkForOpenEquivalenceClaims(game, playerId, request)) {
+                    request.getRequestDispatcher(PUZZLE_GAME_EQUIVALENCE_VIEW_JSP).forward(request, response);
+                } else {
+                    request.getRequestDispatcher(PUZZLE_GAME_ATTACKER_VIEW_JSP).forward(request, response);
+                }
                 break;
             case DEFENDER:
                 request.getRequestDispatcher(PUZZLE_GAME_DEFENDER_VIEW_JSP).forward(request, response);
@@ -416,6 +426,9 @@ public class PuzzleGameManager extends HttpServlet {
         return false;
     }
 
+    /**
+     * This is used both for equivalence puzzles and for attacker puzzles.
+     */
     private void resolveEquivalence(HttpServletRequest request, HttpServletResponse response, HttpSession session)
             throws IOException {
         final Optional<Integer> gameIdOpt = gameId(request);
@@ -454,23 +467,32 @@ public class PuzzleGameManager extends HttpServlet {
         final var resolveAction = action.get();
         switch (resolveAction) {
             case "accept":
-                if (game.getPuzzle().isEquivalent()) {
+                if (game.getType() == PuzzleType.EQUIVALENCE) {
+                    if (game.getPuzzle().isEquivalent()) {
+                        mutant.setEquivalent(Mutant.Equivalence.DECLARED_YES);
+                        mutantRepo.updateMutant(mutant);
+
+                        game.setState(GameState.SOLVED);
+
+                        messages.clear();
+
+                        GameSolvedEvent gse = new GameSolvedEvent();
+                        gse.setGameId(gameId);
+                        notificationService.post(gse);
+                    } else {
+                        messages.add(I18n.marktr("No, this mutant is not equivalent to the class under test."));
+                        game.incrementCurrentRound();
+
+                        ServletUtils.getStringParameter(request, "test")
+                                .ifPresent(t -> previousSubmission.setTestCode(t));
+                    }
+                } else if (game.getType() == PuzzleType.ATTACKER) {
                     mutant.setEquivalent(Mutant.Equivalence.DECLARED_YES);
                     mutantRepo.updateMutant(mutant);
-
-                    game.setState(GameState.SOLVED);
-
-                    messages.clear();
-
-                    GameSolvedEvent gse = new GameSolvedEvent();
-                    gse.setGameId(gameId);
-                    notificationService.post(gse);
-                } else {
-                    messages.add(I18n.marktr("No, this mutant is not equivalent to the class under test."));
+                    messages.add(I18n.marktr("You need to submit a non-equivalent mutant."));
                     game.incrementCurrentRound();
-
-                    ServletUtils.getStringParameter(request, "test")
-                            .ifPresent(t -> previousSubmission.setTestCode(t));
+                } else {
+                    logger.error("Cannot resolve equivalence for this puzzle type: {}", game.getType());
                 }
                 puzzleRepo.updatePuzzleGame(game);
                 break;
@@ -527,7 +549,7 @@ public class PuzzleGameManager extends HttpServlet {
                 TargetExecution compileTestTarget = TargetExecutionDAO.getTargetExecutionForTest(newTest, COMPILE_TEST);
 
                 if (compileTestTarget == null || compileTestTarget.status != TargetExecution.Status.SUCCESS) {
-                    logger.debug("compileTestTarget: " + compileTestTarget);
+                    logger.debug("compileTestTarget: {}", compileTestTarget);
                     messages.add(TEST_DID_NOT_COMPILE_MESSAGE).alert();
 
                     if (compileTestTarget != null) {
@@ -548,7 +570,7 @@ public class PuzzleGameManager extends HttpServlet {
                 TargetExecution testOriginalTarget =
                         TargetExecutionDAO.getTargetExecutionForTest(newTest, TEST_ORIGINAL);
                 if (testOriginalTarget.status != TargetExecution.Status.SUCCESS) {
-                    logger.debug("testOriginalTarget: " + testOriginalTarget);
+                    logger.debug("testOriginalTarget: {}", testOriginalTarget);
                     messages.add(TEST_DID_NOT_PASS_ON_CUT_MESSAGE).alert();
                     messages.add(testOriginalTarget.message).alert();
                     previousSubmission.setTestCode(testText);
@@ -967,14 +989,17 @@ public class PuzzleGameManager extends HttpServlet {
             messages.add(I18n.marktr("Your mutant did not solve the puzzle. Try another one..."));
             game.incrementCurrentRound();
         } else {
-            messages.clear();
-
-            game.setState(GameState.SOLVED);
-
-            GameSolvedEvent gse = new GameSolvedEvent();
-            gse.setGameId(gameId);
-            gse.setAttackPuzzle(true);
-            notificationService.post(gse);
+            messages.add(I18n.marktr("Your mutant survived all tests! Now you need to prove it is not equivalent."));
+            newMutant.setEquivalent(Mutant.Equivalence.PENDING_TEST);
+            mutantRepo.updateMutant(newMutant);
+            //messages.clear();
+//
+            //game.setState(GameState.SOLVED);
+//
+            //GameSolvedEvent gse = new GameSolvedEvent();
+            //gse.setGameId(gameId);
+            //gse.setAttackPuzzle(true);
+            //notificationService.post(gse);
         }
         puzzleRepo.updatePuzzleGame(game);
         Redirect.redirectBack(request, response);

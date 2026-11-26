@@ -1477,4 +1477,27 @@ public class GameManagingUtils implements IGameManagingUtils {
         }
 
     }
+
+    /**
+     * Checks for mutants by a certain player that have been claimed as equivalent.
+     * Adds the parameters needed for an equivalence duel to the request.
+     * @param game The game to check
+     * @param playerId The ID of the player whose mutant are to be checked
+     * @param request The request to which to add the parameters
+     * @return True, if such a mutant exist, false otherwise.
+     */
+    public boolean checkForOpenEquivalenceClaims(AbstractGame game, int playerId, HttpServletRequest request) {
+        for (Mutant mutant : game.getMutantsMarkedEquivalentPending()) {
+            if (mutant.getPlayerId() == playerId) {
+                int defenderId = mutantRepo.getEquivalentDefenderId(mutant);
+                Optional<SimpleUser> defender = userService.getSimpleUserByPlayerId(defenderId);
+
+                request.setAttribute("equivDefender", defender.orElse(null));
+                request.setAttribute("equivMutant", mutant);
+                request.setAttribute("openEquivalenceDuel", true);
+                return true;
+            }
+        }
+        return false;
+    }
 }

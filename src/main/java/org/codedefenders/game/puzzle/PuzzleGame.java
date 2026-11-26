@@ -135,45 +135,6 @@ public class PuzzleGame extends AbstractGame {
         this.puzzle = null;
     }
 
-    /**
-     * Returns the pre-defined mutants from the puzzle. If the mutants are requested
-     * for the first time for this instance, they will be queried from the database.
-     *
-     * @return The pre-defined mutants from the puzzle.
-     */
-    public List<Mutant> getPuzzleMutants() {
-        if (mutants == null) {
-            mutants = getMutants();
-        }
-        return mutants.stream().filter(m -> m.getPlayerId() == DUMMY_ATTACKER_USER_ID).collect(Collectors.toList());
-    }
-
-    /**
-     * Returns the pre-defined tests from the puzzle. If the tests are requested for
-     * the first time for this instance, they will be queried from the database.
-     *
-     * @return The pre-defined tests from the puzzle.
-     */
-    public List<Test> getPuzzleTests() {
-        if (tests == null) {
-            tests = getTests(false);
-        }
-        return tests.stream().filter(t -> t.getPlayerId() == DUMMY_DEFENDER_USER_ID).collect(Collectors.toList());
-    }
-
-    /**
-     * Returns the player-written mutants. If the mutants are requested for the
-     * first time for this instance, they will be queried from the database.
-     *
-     * @return The player-written mutants.
-     */
-    public List<Mutant> getPlayerMutants() {
-        if (mutants == null) {
-            mutants = getMutants();
-        }
-        return mutants.stream().filter(m -> m.getPlayerId() != DUMMY_ATTACKER_USER_ID).collect(Collectors.toList());
-    }
-
     public int getCurrentRound() {
         return currentRound;
     }
@@ -205,10 +166,6 @@ public class PuzzleGame extends AbstractGame {
             puzzle = puzzleRepo.getPuzzleForId(puzzleId);
         }
         return puzzle;
-    }
-
-    public void setCurrentRound(int currentRound) {
-        this.currentRound = currentRound;
     }
 
     /**
