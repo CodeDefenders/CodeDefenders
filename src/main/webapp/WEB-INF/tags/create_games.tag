@@ -167,7 +167,7 @@
                                 <span class="input-group-text position-relative cursor-pointer"
                                       title="${i18n.tr('Upload a class.')}">
                                             <a class="stretched-link text-decoration-none"
-                                               href="${url.forPath(Paths.CLASS_UPLOAD)}?origin=<%=Paths.ADMIN_GAMES%>">
+                                               href="${url.forPath(Paths.CLASS_UPLOAD)}?origin=${url.forPath(createGamesBean.kind == 'ADMIN' ? Paths.ADMIN_GAMES : Paths.CLASSROOM_CREATE_GAMES)}${createGamesBean.kind == 'CLASSROOM' ? '&originClassroom=' += pageContext.request.getParameter("classroomUid") : ''}">
                                                 <i class="fa fa-upload"></i>
                                             </a>
                                         </span>
