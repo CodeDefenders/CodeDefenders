@@ -420,7 +420,7 @@ async function runLandingPageAnimation() {
 
     leftCode.innerHTML =
         `public int max(int a, int b) {
-  <span class="highlight-exec">if (a > b - 1) {</span> <span class="comment">// true</span>
+  <span class="highlight-exec">if (a > b - 1) {</span> <span class="comment">// false</span>
     return a;
   } else {
     return b;
@@ -431,7 +431,7 @@ async function runLandingPageAnimation() {
 
     leftCode.innerHTML =
         `public int max(int a, int b) {
-  if (a > b - 1) { <span class="comment">// true</span>
+  if (a > b - 1) { <span class="comment">// false</span>
     return a;
   } else {
     <span class="highlight-exec">return b;</span>
@@ -442,7 +442,7 @@ async function runLandingPageAnimation() {
 
     leftCode.innerHTML =
         `public int max(int a, int b) {
-  if (a > b - 1) { <span class="comment">// true</span>
+  if (a > b - 1) { <span class="comment">// false</span>
     return a;
   } else {
     <span class="highlight-exec">return b;</span> <span class="comment">// return 5</span>
@@ -472,9 +472,9 @@ async function runLandingPageAnimation() {
     // All tests pass; mutant survives
     await status.set(
         `<span class="ok">
-            <span class="checkmark">✓</span> 
+            <span class="checkmark">✓</span>
             ${i18n.tr('All current tests pass. The mutant survives!')}
-        </span>  
+        </span>
         ${i18n.tr('The attacker gains one point for creating a mutant that survives one test.')}`
     );
 
