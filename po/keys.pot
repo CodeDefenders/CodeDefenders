@@ -2359,159 +2359,167 @@ msgstr "Could not send email to user {0} with email {1}"
 msgid "Your Code Defenders Account"
 msgstr "Your Code Defenders Account"
 
-#: src/main/java/org/codedefenders/servlets/admin/api/AdminPuzzleAPI.java:123
+#: src/main/java/org/codedefenders/servlets/admin/api/AdminPuzzleAPI.java:127
 msgid "Missing puzzleId parameter."
 msgstr "Missing puzzleId parameter."
 
-#: src/main/java/org/codedefenders/servlets/admin/api/AdminPuzzleAPI.java:131
+#: src/main/java/org/codedefenders/servlets/admin/api/AdminPuzzleAPI.java:135
 msgid "Missing puzzleChapterId parameter."
 msgstr "Missing puzzleChapterId parameter."
 
-#: src/main/java/org/codedefenders/servlets/admin/api/AdminPuzzleAPI.java:149
+#: src/main/java/org/codedefenders/servlets/admin/api/AdminPuzzleAPI.java:153
 msgid "Missing puzzleId parameter."
 msgstr "Missing puzzleId parameter."
 
-#: src/main/java/org/codedefenders/servlets/admin/api/AdminPuzzleAPI.java:162
+#: src/main/java/org/codedefenders/servlets/admin/api/AdminPuzzleAPI.java:166
 msgid "Missing puzzleChapterId or create parameter."
 msgstr "Missing puzzleChapterId or create parameter."
 
-#: src/main/java/org/codedefenders/servlets/admin/api/AdminPuzzleAPI.java:171
+#: src/main/java/org/codedefenders/servlets/admin/api/AdminPuzzleAPI.java:175
 msgid "Requested URL not available."
 msgstr "Requested URL not available."
 
-#: src/main/java/org/codedefenders/servlets/admin/api/AdminPuzzleAPI.java:183
+#: src/main/java/org/codedefenders/servlets/admin/api/AdminPuzzleAPI.java:187
 msgid "Missing parameter."
 msgstr "Missing parameter."
 
-#: src/main/java/org/codedefenders/servlets/admin/api/AdminPuzzleAPI.java:191
+#: src/main/java/org/codedefenders/servlets/admin/api/AdminPuzzleAPI.java:195
 msgid "Missing puzzleChapterId parameter."
 msgstr "Missing puzzleChapterId parameter."
 
-#: src/main/java/org/codedefenders/servlets/admin/api/AdminPuzzleAPI.java:197
+#: src/main/java/org/codedefenders/servlets/admin/api/AdminPuzzleAPI.java:201
 msgid "Requested URL not available."
 msgstr "Requested URL not available."
 
-#: src/main/java/org/codedefenders/servlets/admin/api/AdminPuzzleAPI.java:204
+#: src/main/java/org/codedefenders/servlets/admin/api/AdminPuzzleAPI.java:208
 msgid "Puzzle not found."
 msgstr "Puzzle not found."
 
-#: src/main/java/org/codedefenders/servlets/admin/api/AdminPuzzleAPI.java:209
+#: src/main/java/org/codedefenders/servlets/admin/api/AdminPuzzleAPI.java:213
 msgid "Cannot delete puzzle {0} because games exist for that puzzle."
 msgstr "Cannot delete puzzle {0} because games exist for that puzzle."
 
-#: src/main/java/org/codedefenders/servlets/admin/api/AdminPuzzleAPI.java:239
+#: src/main/java/org/codedefenders/servlets/admin/api/AdminPuzzleAPI.java:243
 msgid "Removed puzzle {0}."
 msgstr "Removed puzzle {0}."
 
-#: src/main/java/org/codedefenders/servlets/admin/api/AdminPuzzleAPI.java:241
+#: src/main/java/org/codedefenders/servlets/admin/api/AdminPuzzleAPI.java:245
 msgid "Couldn't update puzzle {0}"
 msgstr "Couldn't update puzzle {0}"
 
-#: src/main/java/org/codedefenders/servlets/admin/api/AdminPuzzleAPI.java:250
+#: src/main/java/org/codedefenders/servlets/admin/api/AdminPuzzleAPI.java:254
 msgid "Puzzle chapter not found."
 msgstr "Puzzle chapter not found."
 
-#: src/main/java/org/codedefenders/servlets/admin/api/AdminPuzzleAPI.java:254
+#: src/main/java/org/codedefenders/servlets/admin/api/AdminPuzzleAPI.java:258
 msgid "Failed to remove puzzle chapter."
 msgstr "Failed to remove puzzle chapter."
 
-#: src/main/java/org/codedefenders/servlets/admin/api/AdminPuzzleAPI.java:257
+#: src/main/java/org/codedefenders/servlets/admin/api/AdminPuzzleAPI.java:261
 msgid "Removed puzzle chapter."
 msgstr "Removed puzzle chapter."
 
-#: src/main/java/org/codedefenders/servlets/admin/api/AdminPuzzleAPI.java:280
+#: src/main/java/org/codedefenders/servlets/admin/api/AdminPuzzleAPI.java:284
 msgid "Puzzle not found."
 msgstr "Puzzle not found."
 
-#: src/main/java/org/codedefenders/servlets/admin/api/AdminPuzzleAPI.java:295
+#: src/main/java/org/codedefenders/servlets/admin/api/AdminPuzzleAPI.java:299
 msgid "Puzzle chapter not found."
 msgstr "Puzzle chapter not found."
 
-#: src/main/java/org/codedefenders/servlets/admin/api/AdminPuzzleAPI.java:317
+#: src/main/java/org/codedefenders/servlets/admin/api/AdminPuzzleAPI.java:321
 msgid "Puzzle not found."
 msgstr "Puzzle not found."
 
-#: src/main/java/org/codedefenders/servlets/admin/api/AdminPuzzleAPI.java:323
+#: src/main/java/org/codedefenders/servlets/admin/api/AdminPuzzleAPI.java:327
 msgid "No valid request body provided"
 msgstr "No valid request body provided"
 
-#: src/main/java/org/codedefenders/servlets/admin/api/AdminPuzzleAPI.java:333
+#: src/main/java/org/codedefenders/servlets/admin/api/AdminPuzzleAPI.java:337
 msgid "Invalid title."
 msgstr "Invalid title."
 
-#: src/main/java/org/codedefenders/servlets/admin/api/AdminPuzzleAPI.java:338
+#: src/main/java/org/codedefenders/servlets/admin/api/AdminPuzzleAPI.java:342
 msgid "Invalid description."
 msgstr "Invalid description."
 
-#: src/main/java/org/codedefenders/servlets/admin/api/AdminPuzzleAPI.java:343
+#: src/main/java/org/codedefenders/servlets/admin/api/AdminPuzzleAPI.java:347
 msgid "Invalid maxAssertionsPerTest."
 msgstr "Invalid maxAssertionsPerTest."
 
-#: src/main/java/org/codedefenders/servlets/admin/api/AdminPuzzleAPI.java:348
+#: src/main/java/org/codedefenders/servlets/admin/api/AdminPuzzleAPI.java:352
 msgid "Invalid editableLinesStart."
 msgstr "Invalid editableLinesStart."
 
-#: src/main/java/org/codedefenders/servlets/admin/api/AdminPuzzleAPI.java:353
+#: src/main/java/org/codedefenders/servlets/admin/api/AdminPuzzleAPI.java:357
 msgid "Invalid editableLinesEnd."
 msgstr "Invalid editableLinesEnd."
 
-#: src/main/java/org/codedefenders/servlets/admin/api/AdminPuzzleAPI.java:357
+#: src/main/java/org/codedefenders/servlets/admin/api/AdminPuzzleAPI.java:361
 msgid "Invalid editable lines."
 msgstr "Invalid editable lines."
 
-#: src/main/java/org/codedefenders/servlets/admin/api/AdminPuzzleAPI.java:368
+#: src/main/java/org/codedefenders/servlets/admin/api/AdminPuzzleAPI.java:372
 msgid "Failed to update puzzle."
 msgstr "Failed to update puzzle."
 
-#: src/main/java/org/codedefenders/servlets/admin/api/AdminPuzzleAPI.java:378
+#: src/main/java/org/codedefenders/servlets/admin/api/AdminPuzzleAPI.java:382
 msgid "Updated puzzle."
 msgstr "Updated puzzle."
 
-#: src/main/java/org/codedefenders/servlets/admin/api/AdminPuzzleAPI.java:388
+#: src/main/java/org/codedefenders/servlets/admin/api/AdminPuzzleAPI.java:392
 msgid "No valid request body provided"
 msgstr "No valid request body provided"
 
-#: src/main/java/org/codedefenders/servlets/admin/api/AdminPuzzleAPI.java:398
+#: src/main/java/org/codedefenders/servlets/admin/api/AdminPuzzleAPI.java:402
 msgid "Invalid title."
 msgstr "Invalid title."
 
-#: src/main/java/org/codedefenders/servlets/admin/api/AdminPuzzleAPI.java:403
+#: src/main/java/org/codedefenders/servlets/admin/api/AdminPuzzleAPI.java:407
 msgid "Invalid description."
 msgstr "Invalid description."
 
-#: src/main/java/org/codedefenders/servlets/admin/api/AdminPuzzleAPI.java:415
+#: src/main/java/org/codedefenders/servlets/admin/api/AdminPuzzleAPI.java:419
 msgid "Created puzzle chapter."
 msgstr "Created puzzle chapter."
 
-#: src/main/java/org/codedefenders/servlets/admin/api/AdminPuzzleAPI.java:426
+#: src/main/java/org/codedefenders/servlets/admin/api/AdminPuzzleAPI.java:430
 msgid "Puzzle chapter not found."
 msgstr "Puzzle chapter not found."
 
-#: src/main/java/org/codedefenders/servlets/admin/api/AdminPuzzleAPI.java:432
+#: src/main/java/org/codedefenders/servlets/admin/api/AdminPuzzleAPI.java:436
 msgid "No valid request body provided"
 msgstr "No valid request body provided"
 
-#: src/main/java/org/codedefenders/servlets/admin/api/AdminPuzzleAPI.java:442
+#: src/main/java/org/codedefenders/servlets/admin/api/AdminPuzzleAPI.java:446
 msgid "Invalid title."
 msgstr "Invalid title."
 
-#: src/main/java/org/codedefenders/servlets/admin/api/AdminPuzzleAPI.java:447
+#: src/main/java/org/codedefenders/servlets/admin/api/AdminPuzzleAPI.java:457
+msgid "Invalid date format."
+msgstr "Invalid date format."
+
+#: src/main/java/org/codedefenders/servlets/admin/api/AdminPuzzleAPI.java:464
+msgid "Days available must be a positive number."
+msgstr "Days available must be a positive number."
+
+#: src/main/java/org/codedefenders/servlets/admin/api/AdminPuzzleAPI.java:472
 msgid "Invalid description."
 msgstr "Invalid description."
 
-#: src/main/java/org/codedefenders/servlets/admin/api/AdminPuzzleAPI.java:453
+#: src/main/java/org/codedefenders/servlets/admin/api/AdminPuzzleAPI.java:478
 msgid "Failed to update puzzle chapter."
 msgstr "Failed to update puzzle chapter."
 
-#: src/main/java/org/codedefenders/servlets/admin/api/AdminPuzzleAPI.java:463
+#: src/main/java/org/codedefenders/servlets/admin/api/AdminPuzzleAPI.java:489
 msgid "Updated puzzle chapter."
 msgstr "Updated puzzle chapter."
 
-#: src/main/java/org/codedefenders/servlets/admin/api/AdminPuzzleAPI.java:473
+#: src/main/java/org/codedefenders/servlets/admin/api/AdminPuzzleAPI.java:499
 msgid "No valid request body provided"
 msgstr "No valid request body provided"
 
-#: src/main/java/org/codedefenders/servlets/admin/api/AdminPuzzleAPI.java:484
+#: src/main/java/org/codedefenders/servlets/admin/api/AdminPuzzleAPI.java:510
 msgid "Updated puzzle and chapter positions."
 msgstr "Updated puzzle and chapter positions."
 
@@ -3191,39 +3199,35 @@ msgstr "The remaining time cannot be below {0} minutes."
 msgid "The new remaining duration must be at most {0} minutes."
 msgstr "The new remaining duration must be at most {0} minutes."
 
-#: src/main/java/org/codedefenders/servlets/games/puzzle/PuzzleGameManager.java:483
+#: src/main/java/org/codedefenders/servlets/games/puzzle/PuzzleGameManager.java:482
 msgid "No, this mutant is not equivalent to the class under test."
 msgstr "No, this mutant is not equivalent to the class under test."
 
-#: src/main/java/org/codedefenders/servlets/games/puzzle/PuzzleGameManager.java:492
-msgid "You need to submit a non-equivalent mutant."
-msgstr "You need to submit a non-equivalent mutant."
-
-#: src/main/java/org/codedefenders/servlets/games/puzzle/PuzzleGameManager.java:609
+#: src/main/java/org/codedefenders/servlets/games/puzzle/PuzzleGameManager.java:600
 msgid "Your test did not kill the mutant. Try again."
 msgstr "Your test did not kill the mutant. Try again."
 
-#: src/main/java/org/codedefenders/servlets/games/puzzle/PuzzleGameManager.java:787
+#: src/main/java/org/codedefenders/servlets/games/puzzle/PuzzleGameManager.java:778
 msgid "Your test did not solve the puzzle. Try another one..."
 msgstr "Your test did not solve the puzzle. Try another one..."
 
-#: src/main/java/org/codedefenders/servlets/games/puzzle/PuzzleGameManager.java:989
+#: src/main/java/org/codedefenders/servlets/games/puzzle/PuzzleGameManager.java:980
 msgid "Your mutant did not solve the puzzle. Try another one..."
 msgstr "Your mutant did not solve the puzzle. Try another one..."
 
-#: src/main/java/org/codedefenders/servlets/games/puzzle/PuzzleGameManager.java:992
-msgid "Your mutant survived all tests! Now you need to prove it is not equivalent."
-msgstr "Your mutant survived all tests! Now you need to prove it is not equivalent."
+#: src/main/java/org/codedefenders/servlets/games/puzzle/PuzzleGameManager.java:1049
+msgid "You solved today's puzzle, come back tomorrow for the next one! (<a href='{0}'>Advent Calendar</a>)."
+msgstr "You solved today's puzzle, come back tomorrow for the next one! (<a href='{0}'>Advent Calendar</a>)."
 
-#: src/main/java/org/codedefenders/servlets/games/puzzle/PuzzleGameManager.java:1071
-msgid "<br>\nYou solved all the puzzles of the current chapter!\nStart with the\n<a href="{0}?puzzleId={1,number,#}">first puzzle</a>\nof the next chapter "{2}", or go back to the\n<a href="{0}">Puzzle Overview</a>.\n"
-msgstr "<br>\nYou solved all the puzzles of the current chapter!\nStart with the\n<a href="{0}?puzzleId={1,number,#}">first puzzle</a>\nof the next chapter "{2}", or go back to the\n<a href="{0}">Puzzle Overview</a>.\n"
+#: src/main/java/org/codedefenders/servlets/games/puzzle/PuzzleGameManager.java:1077
+msgid "<br>\nYou solved all the puzzles of the current chapter!\nStart with the\n<a href="{0}?puzzleId={1,number,#}">first puzzle</a>\nof the next chapter "{2}", or go back to the\n<a href="{3}">Puzzle Overview</a>.\n"
+msgstr "<br>\nYou solved all the puzzles of the current chapter!\nStart with the\n<a href="{0}?puzzleId={1,number,#}">first puzzle</a>\nof the next chapter "{2}", or go back to the\n<a href="{3}">Puzzle Overview</a>.\n"
 
-#: src/main/java/org/codedefenders/servlets/games/puzzle/PuzzleGameManager.java:1084
-msgid "Try to solve the\n<a href="{0}?puzzleId={1,number,#}">next Puzzle</a>,\nor go back to the\n<a href="{0}">Puzzle Overview</a>.\n"
-msgstr "Try to solve the\n<a href="{0}?puzzleId={1,number,#}">next Puzzle</a>,\nor go back to the\n<a href="{0}">Puzzle Overview</a>.\n"
+#: src/main/java/org/codedefenders/servlets/games/puzzle/PuzzleGameManager.java:1092
+msgid "Try to solve the\n<a href="{0}?puzzleId={1,number,#}">next Puzzle</a>,\nor go back to the\n<a href="{2}">Puzzle Overview</a>.\n"
+msgstr "Try to solve the\n<a href="{0}?puzzleId={1,number,#}">next Puzzle</a>,\nor go back to the\n<a href="{2}">Puzzle Overview</a>.\n"
 
-#: src/main/java/org/codedefenders/servlets/games/puzzle/PuzzleGameManager.java:1105
+#: src/main/java/org/codedefenders/servlets/games/puzzle/PuzzleGameManager.java:1115
 msgid "You solved all the puzzles of the current chapter, go back to the <a href=\"{0}\">Puzzle Overview</a>."
 msgstr "You solved all the puzzles of the current chapter, go back to the <a href=\"{0}\">Puzzle Overview</a>."
 
@@ -3307,11 +3311,11 @@ msgstr "Your two password entries did not match"
 msgid "Your password reset link is not valid or has expired."
 msgstr "Your password reset link is not valid or has expired."
 
-#: src/main/java/org/codedefenders/servlets/registration/UserServlet.java:62
+#: src/main/java/org/codedefenders/servlets/registration/UserServlet.java:69
 msgid "Could not create user. Password entries did not match."
 msgstr "Could not create user. Password entries did not match."
 
-#: src/main/java/org/codedefenders/servlets/registration/UserServlet.java:67
+#: src/main/java/org/codedefenders/servlets/registration/UserServlet.java:74
 msgid "Your user has been created. You can login now."
 msgstr "Your user has been created. You can login now."
 
@@ -3343,33 +3347,37 @@ msgstr "Failed to update keep previous test preference."
 msgid "Successfully updated profile information."
 msgstr "Successfully updated profile information."
 
-#: src/main/java/org/codedefenders/servlets/UserSettingsManager.java:139
-msgid "Failed to update profile information. Please contact the page administrator."
-msgstr "Failed to update profile information. Please contact the page administrator."
-
-#: src/main/java/org/codedefenders/servlets/UserSettingsManager.java:147
+#: src/main/java/org/codedefenders/servlets/UserSettingsManager.java:148
 msgid "Successfully updated language."
 msgstr "Successfully updated language."
 
-#: src/main/java/org/codedefenders/servlets/UserSettingsManager.java:150
+#: src/main/java/org/codedefenders/servlets/UserSettingsManager.java:151
 msgid "Failed to update language. Please contact the page administrator"
 msgstr "Failed to update language. Please contact the page administrator"
 
-#: src/main/java/org/codedefenders/servlets/UserSettingsManager.java:160
+#: src/main/java/org/codedefenders/servlets/UserSettingsManager.java:161
 msgid "Successfully changed password."
 msgstr "Successfully changed password."
 
-#: src/main/java/org/codedefenders/servlets/UserSettingsManager.java:163
+#: src/main/java/org/codedefenders/servlets/UserSettingsManager.java:164
 msgid "Failed to change password. Please contact the page administrator."
 msgstr "Failed to change password. Please contact the page administrator."
 
-#: src/main/java/org/codedefenders/servlets/UserSettingsManager.java:167
+#: src/main/java/org/codedefenders/servlets/UserSettingsManager.java:168
 msgid "No or invalid password provided."
 msgstr "No or invalid password provided."
 
-#: src/main/java/org/codedefenders/servlets/UserSettingsManager.java:186
+#: src/main/java/org/codedefenders/servlets/UserSettingsManager.java:187
 msgid "Failed to set your account as inactive. Please contact the page administrator."
 msgstr "Failed to set your account as inactive. Please contact the page administrator."
+
+#: src/main/java/org/codedefenders/servlets/UserSettingsManager.java:213
+msgid "Failed to update profile information. Please contact the page administrator."
+msgstr "Failed to update profile information. Please contact the page administrator."
+
+#: src/main/java/org/codedefenders/servlets/UserSettingsManager.java:229
+msgid "Failed to update profile information. Please contact the page administrator."
+msgstr "Failed to update profile information. Please contact the page administrator."
 
 #: src/main/java/org/codedefenders/servlets/util/ServletUtils.java:52
 msgid "Your test could not run within the execution limits. Please simplify it or try again later."
@@ -3379,151 +3387,151 @@ msgstr "Your test could not run within the execution limits. Please simplify it 
 msgid "Game is now in grace period."
 msgstr "Game is now in grace period."
 
-#: src/main/java/org/codedefenders/util/Constants.java:106
+#: src/main/java/org/codedefenders/util/Constants.java:107
 msgid "You won!"
 msgstr "You won!"
 
-#: src/main/java/org/codedefenders/util/Constants.java:107
+#: src/main/java/org/codedefenders/util/Constants.java:108
 msgid "You lost!"
 msgstr "You lost!"
 
-#: src/main/java/org/codedefenders/util/Constants.java:108
+#: src/main/java/org/codedefenders/util/Constants.java:109
 msgid "It was a draw!"
 msgstr "It was a draw!"
 
-#: src/main/java/org/codedefenders/util/Constants.java:110
+#: src/main/java/org/codedefenders/util/Constants.java:111
 msgid "Sorry! An error on the server prevented the compilation of your test."
 msgstr "Sorry! An error on the server prevented the compilation of your test."
 
-#: src/main/java/org/codedefenders/util/Constants.java:111
+#: src/main/java/org/codedefenders/util/Constants.java:112
 msgid "Your test did not compile. Try again, but with compilable code."
 msgstr "Your test did not compile. Try again, but with compilable code."
 
-#: src/main/java/org/codedefenders/util/Constants.java:112
+#: src/main/java/org/codedefenders/util/Constants.java:113
 msgid "Your test is not valid. Remember the rules: Only one non-empty test, at most {0} assertions per test, no conditionals and no loops!"
 msgstr "Your test is not valid. Remember the rules: Only one non-empty test, at most {0} assertions per test, no conditionals and no loops!"
 
-#: src/main/java/org/codedefenders/util/Constants.java:113
+#: src/main/java/org/codedefenders/util/Constants.java:114
 msgid "Great! Your test compiled and passed on the original class under test."
 msgstr "Great! Your test compiled and passed on the original class under test."
 
-#: src/main/java/org/codedefenders/util/Constants.java:114
+#: src/main/java/org/codedefenders/util/Constants.java:115
 msgid "Your test did not pass on the original class under test. Try again."
 msgstr "Your test did not pass on the original class under test. Try again."
 
-#: src/main/java/org/codedefenders/util/Constants.java:115
+#: src/main/java/org/codedefenders/util/Constants.java:116
 msgid "Yay, your test killed the allegedly equivalent mutant. You won the duel!"
 msgstr "Yay, your test killed the allegedly equivalent mutant. You won the duel!"
 
-#: src/main/java/org/codedefenders/util/Constants.java:116
+#: src/main/java/org/codedefenders/util/Constants.java:117
 msgid "Oh no, your test did not kill the possibly equivalent mutant! You lost the duel."
 msgstr "Oh no, your test did not kill the possibly equivalent mutant! You lost the duel."
 
-#: src/main/java/org/codedefenders/util/Constants.java:117
+#: src/main/java/org/codedefenders/util/Constants.java:118
 msgid "Oh no, your test did not kill the possibly equivalent mutant! You lost the duel. However, the mutant was killable!"
 msgstr "Oh no, your test did not kill the possibly equivalent mutant! You lost the duel. However, the mutant was killable!"
 
-#: src/main/java/org/codedefenders/util/Constants.java:118
+#: src/main/java/org/codedefenders/util/Constants.java:119
 msgid "Oh no, your test did not kill the possibly equivalent mutant! You lost the duel. Unfortunately, the mutant was killable!"
 msgstr "Oh no, your test did not kill the possibly equivalent mutant! You lost the duel. Unfortunately, the mutant was killable!"
 
-#: src/main/java/org/codedefenders/util/Constants.java:119
+#: src/main/java/org/codedefenders/util/Constants.java:120
 msgid "Test submitted and ready to kill mutants!"
 msgstr "Test submitted and ready to kill mutants!"
 
-#: src/main/java/org/codedefenders/util/Constants.java:120
+#: src/main/java/org/codedefenders/util/Constants.java:121
 msgid "Your test has not killed any mutants, just yet."
 msgstr "Your test has not killed any mutants, just yet."
 
-#: src/main/java/org/codedefenders/util/Constants.java:121
+#: src/main/java/org/codedefenders/util/Constants.java:122
 msgid "Great, your test killed the last mutant!"
 msgstr "Great, your test killed the last mutant!"
 
-#: src/main/java/org/codedefenders/util/Constants.java:122
+#: src/main/java/org/codedefenders/util/Constants.java:123
 msgid "Great, your test killed a mutant!"
 msgstr "Great, your test killed a mutant!"
 
-#: src/main/java/org/codedefenders/util/Constants.java:123
+#: src/main/java/org/codedefenders/util/Constants.java:124
 msgid "Awesome! Your test killed {0} mutants!"
 msgstr "Awesome! Your test killed {0} mutants!"
 
-#: src/main/java/org/codedefenders/util/Constants.java:125
+#: src/main/java/org/codedefenders/util/Constants.java:126
 msgid "Your mutant was compiled successfully."
 msgstr "Your mutant was compiled successfully."
 
-#: src/main/java/org/codedefenders/util/Constants.java:126
+#: src/main/java/org/codedefenders/util/Constants.java:127
 msgid "The mutant was accepted as equivalent."
 msgstr "The mutant was accepted as equivalent."
 
-#: src/main/java/org/codedefenders/util/Constants.java:127
+#: src/main/java/org/codedefenders/util/Constants.java:128
 msgid "The mutant was accepted as equivalent. However, the mutant was killable!"
 msgstr "The mutant was accepted as equivalent. However, the mutant was killable!"
 
-#: src/main/java/org/codedefenders/util/Constants.java:128
+#: src/main/java/org/codedefenders/util/Constants.java:129
 msgid "The mutant was accepted as equivalent. However, the mutant was killable! You can view an example for a killing test in the mutant accordion."
 msgstr "The mutant was accepted as equivalent. However, the mutant was killable! You can view an example for a killing test in the mutant accordion."
 
-#: src/main/java/org/codedefenders/util/Constants.java:129
+#: src/main/java/org/codedefenders/util/Constants.java:130
 msgid "Your mutant failed to compile. Try again."
 msgstr "Your mutant failed to compile. Try again."
 
-#: src/main/java/org/codedefenders/util/Constants.java:130
+#: src/main/java/org/codedefenders/util/Constants.java:131
 msgid "Invalid mutant, sorry! Your mutant is identical to the CUT or it contains invalid code (ifs, loops, or new logical ops.)"
 msgstr "Invalid mutant, sorry! Your mutant is identical to the CUT or it contains invalid code (ifs, loops, or new logical ops.)"
 
-#: src/main/java/org/codedefenders/util/Constants.java:131
+#: src/main/java/org/codedefenders/util/Constants.java:132
 msgid "Oops! Something went wrong and the mutant was not created."
 msgstr "Oops! Something went wrong and the mutant was not created."
 
-#: src/main/java/org/codedefenders/util/Constants.java:132
+#: src/main/java/org/codedefenders/util/Constants.java:133
 msgid "Sorry, your mutant already exists in this game!"
 msgstr "Sorry, your mutant already exists in this game!"
 
-#: src/main/java/org/codedefenders/util/Constants.java:133
+#: src/main/java/org/codedefenders/util/Constants.java:134
 msgid "Mutant claimed as equivalent, waiting for attacker to respond."
 msgstr "Mutant claimed as equivalent, waiting for attacker to respond."
 
-#: src/main/java/org/codedefenders/util/Constants.java:134
+#: src/main/java/org/codedefenders/util/Constants.java:135
 msgid "Something went wrong claiming an equivalent mutant"
 msgstr "Something went wrong claiming an equivalent mutant"
 
-#: src/main/java/org/codedefenders/util/Constants.java:135
+#: src/main/java/org/codedefenders/util/Constants.java:136
 msgid "Cheeky! You cannot claim equivalence on untested lines!"
 msgstr "Cheeky! You cannot claim equivalence on untested lines!"
 
-#: src/main/java/org/codedefenders/util/Constants.java:136
+#: src/main/java/org/codedefenders/util/Constants.java:137
 msgid "Test {0} killed your mutant. Better luck with the next one!"
 msgstr "Test {0} killed your mutant. Better luck with the next one!"
 
-#: src/main/java/org/codedefenders/util/Constants.java:137
+#: src/main/java/org/codedefenders/util/Constants.java:138
 msgid "Mutant submitted, may the force be with it."
 msgstr "Mutant submitted, may the force be with it."
 
-#: src/main/java/org/codedefenders/util/Constants.java:138
+#: src/main/java/org/codedefenders/util/Constants.java:139
 msgid "Cool, your mutant survived its first test."
 msgstr "Cool, your mutant survived its first test."
 
-#: src/main/java/org/codedefenders/util/Constants.java:139
+#: src/main/java/org/codedefenders/util/Constants.java:140
 msgid "Awesome, your mutant survived {0} tests!"
 msgstr "Awesome, your mutant survived {0} tests!"
 
-#: src/main/java/org/codedefenders/util/Constants.java:141
+#: src/main/java/org/codedefenders/util/Constants.java:142
 msgid "You must declare your intention."
 msgstr "You must declare your intention."
 
-#: src/main/java/org/codedefenders/util/Constants.java:144
+#: src/main/java/org/codedefenders/util/Constants.java:145
 msgid "Success!"
 msgstr "Success!"
 
-#: src/main/java/org/codedefenders/util/Constants.java:149
+#: src/main/java/org/codedefenders/util/Constants.java:150
 msgid "Sorry, your mutant cannot be accepted because you have pending equivalence duels!\nNo worries your mutant would be there ready to be submitted once you solve all your equivalence duels."
 msgstr "Sorry, your mutant cannot be accepted because you have pending equivalence duels!\nNo worries your mutant would be there ready to be submitted once you solve all your equivalence duels."
 
-#: src/main/java/org/codedefenders/util/Constants.java:151
+#: src/main/java/org/codedefenders/util/Constants.java:152
 msgid "Sorry, no kill message available for this mutant"
 msgstr "Sorry, no kill message available for this mutant"
 
-#: src/main/java/org/codedefenders/util/Constants.java:156
+#: src/main/java/org/codedefenders/util/Constants.java:157
 msgid "Hey! You're not allowed to do that!"
 msgstr "Hey! You're not allowed to do that!"
 
@@ -6239,211 +6247,235 @@ msgstr "Go"
 msgid "Scroll to chapter"
 msgstr "Scroll to chapter"
 
+#: src/main/webapp/jsp/admin_puzzle_management.jsp:808
+msgid "Title"
+msgstr "Title"
+
 #: src/main/webapp/jsp/admin_puzzle_management.jsp:812
 msgid "Please enter a title."
 msgstr "Please enter a title."
+
+#: src/main/webapp/jsp/admin_puzzle_management.jsp:818
+msgid "Description"
+msgstr "Description"
 
 #: src/main/webapp/jsp/admin_puzzle_management.jsp:820
 msgid "Description"
 msgstr "Description"
 
-#: src/main/webapp/jsp/admin_puzzle_management.jsp:825
+#: src/main/webapp/jsp/admin_puzzle_management.jsp:827
+msgid "Start date for seasonal chapters (MM-dd, keep empty to keep this chapter available all year)"
+msgstr "Start date for seasonal chapters (MM-dd, keep empty to keep this chapter available all year)"
+
+#: src/main/webapp/jsp/admin_puzzle_management.jsp:836
+msgid "Days available after the start date"
+msgstr "Days available after the start date"
+
+#: src/main/webapp/jsp/admin_puzzle_management.jsp:839
+msgid "Enter a positive number of days."
+msgstr "Enter a positive number of days."
+
+#: src/main/webapp/jsp/admin_puzzle_management.jsp:845
+msgid "HTML shown after completing the chapter"
+msgstr "HTML shown after completing the chapter"
+
+#: src/main/webapp/jsp/admin_puzzle_management.jsp:851
 msgid "Edit Chapter"
 msgstr "Edit Chapter"
 
-#: src/main/webapp/jsp/admin_puzzle_management.jsp:826
+#: src/main/webapp/jsp/admin_puzzle_management.jsp:852
 msgid "Cancel"
 msgstr "Cancel"
 
-#: src/main/webapp/jsp/admin_puzzle_management.jsp:854
+#: src/main/webapp/jsp/admin_puzzle_management.jsp:892
 msgid "Success"
 msgstr "Success"
 
-#: src/main/webapp/jsp/admin_puzzle_management.jsp:856
+#: src/main/webapp/jsp/admin_puzzle_management.jsp:894
 msgid "Error"
 msgstr "Error"
 
-#: src/main/webapp/jsp/admin_puzzle_management.jsp:881
+#: src/main/webapp/jsp/admin_puzzle_management.jsp:919
 msgid "Title"
 msgstr "Title"
 
-#: src/main/webapp/jsp/admin_puzzle_management.jsp:883
+#: src/main/webapp/jsp/admin_puzzle_management.jsp:921
 msgid "Title"
 msgstr "Title"
 
-#: src/main/webapp/jsp/admin_puzzle_management.jsp:885
+#: src/main/webapp/jsp/admin_puzzle_management.jsp:923
 msgid "Please enter a title."
 msgstr "Please enter a title."
 
-#: src/main/webapp/jsp/admin_puzzle_management.jsp:891
+#: src/main/webapp/jsp/admin_puzzle_management.jsp:929
 msgid "Description"
 msgstr "Description"
 
-#: src/main/webapp/jsp/admin_puzzle_management.jsp:893
+#: src/main/webapp/jsp/admin_puzzle_management.jsp:931
 msgid "Description"
 msgstr "Description"
 
-#: src/main/webapp/jsp/admin_puzzle_management.jsp:899
+#: src/main/webapp/jsp/admin_puzzle_management.jsp:937
 msgid "Max. Assertions"
 msgstr "Max. Assertions"
 
-#: src/main/webapp/jsp/admin_puzzle_management.jsp:907
+#: src/main/webapp/jsp/admin_puzzle_management.jsp:945
 msgid "First Editable Line"
 msgstr "First Editable Line"
 
-#: src/main/webapp/jsp/admin_puzzle_management.jsp:912
+#: src/main/webapp/jsp/admin_puzzle_management.jsp:950
 msgid "Last Editable Line"
 msgstr "Last Editable Line"
 
-#: src/main/webapp/jsp/admin_puzzle_management.jsp:920
+#: src/main/webapp/jsp/admin_puzzle_management.jsp:958
 msgid "Game Level"
 msgstr "Game Level"
 
-#: src/main/webapp/jsp/admin_puzzle_management.jsp:924
+#: src/main/webapp/jsp/admin_puzzle_management.jsp:962
 msgid "Easy"
 msgstr "Easy"
 
-#: src/main/webapp/jsp/admin_puzzle_management.jsp:925
+#: src/main/webapp/jsp/admin_puzzle_management.jsp:963
 msgid "Please select a level."
 msgstr "Please select a level."
 
-#: src/main/webapp/jsp/admin_puzzle_management.jsp:931
+#: src/main/webapp/jsp/admin_puzzle_management.jsp:969
 msgid "Hard"
 msgstr "Hard"
 
-#: src/main/webapp/jsp/admin_puzzle_management.jsp:938
+#: src/main/webapp/jsp/admin_puzzle_management.jsp:976
 msgid "Equivalence"
 msgstr "Equivalence"
 
-#: src/main/webapp/jsp/admin_puzzle_management.jsp:942
+#: src/main/webapp/jsp/admin_puzzle_management.jsp:980
 msgid "Mutant equivalent"
 msgstr "Mutant equivalent"
 
-#: src/main/webapp/jsp/admin_puzzle_management.jsp:948
+#: src/main/webapp/jsp/admin_puzzle_management.jsp:986
 msgid "Edit Puzzle"
 msgstr "Edit Puzzle"
 
-#: src/main/webapp/jsp/admin_puzzle_management.jsp:949
+#: src/main/webapp/jsp/admin_puzzle_management.jsp:987
 msgid "Cancel"
 msgstr "Cancel"
 
-#: src/main/webapp/jsp/admin_puzzle_management.jsp:1010
+#: src/main/webapp/jsp/admin_puzzle_management.jsp:1048
 msgid "Success"
 msgstr "Success"
 
-#: src/main/webapp/jsp/admin_puzzle_management.jsp:1012
+#: src/main/webapp/jsp/admin_puzzle_management.jsp:1050
 msgid "Error"
 msgstr "Error"
 
-#: src/main/webapp/jsp/admin_puzzle_management.jsp:1035
+#: src/main/webapp/jsp/admin_puzzle_management.jsp:1073
 msgid "Are you sure you want to delete chapter {0}?"
 msgstr "Are you sure you want to delete chapter {0}?"
 
-#: src/main/webapp/jsp/admin_puzzle_management.jsp:1036
+#: src/main/webapp/jsp/admin_puzzle_management.jsp:1074
 msgid "Any puzzles left in the chapter will be moved to <span class=\"px-1 border rounded-1\">Unassigned</span>."
 msgstr "Any puzzles left in the chapter will be moved to <span class=\"px-1 border rounded-1\">Unassigned</span>."
 
-#: src/main/webapp/jsp/admin_puzzle_management.jsp:1039
+#: src/main/webapp/jsp/admin_puzzle_management.jsp:1077
 msgid "Delete Chapter"
 msgstr "Delete Chapter"
 
-#: src/main/webapp/jsp/admin_puzzle_management.jsp:1040
-msgid "Cancel"
-msgstr "Cancel"
-
-#: src/main/webapp/jsp/admin_puzzle_management.jsp:1059
-msgid "Success"
-msgstr "Success"
-
-#: src/main/webapp/jsp/admin_puzzle_management.jsp:1061
-msgid "Error"
-msgstr "Error"
-
-#: src/main/webapp/jsp/admin_puzzle_management.jsp:1084
-msgid "Are you sure you want to permanently delete puzzle {0}?"
-msgstr "Are you sure you want to permanently delete puzzle {0}?"
-
-#: src/main/webapp/jsp/admin_puzzle_management.jsp:1088
-msgid "Delete Puzzle"
-msgstr "Delete Puzzle"
-
-#: src/main/webapp/jsp/admin_puzzle_management.jsp:1089
+#: src/main/webapp/jsp/admin_puzzle_management.jsp:1078
 msgid "Cancel"
 msgstr "Cancel"
 
 #: src/main/webapp/jsp/admin_puzzle_management.jsp:1097
-msgid "Delete"
-msgstr "Delete"
-
-#: src/main/webapp/jsp/admin_puzzle_management.jsp:1104
 msgid "Success"
 msgstr "Success"
 
-#: src/main/webapp/jsp/admin_puzzle_management.jsp:1106
+#: src/main/webapp/jsp/admin_puzzle_management.jsp:1099
 msgid "Error"
 msgstr "Error"
 
-#: src/main/webapp/jsp/admin_puzzle_management.jsp:1125
-msgid "Title"
-msgstr "Title"
+#: src/main/webapp/jsp/admin_puzzle_management.jsp:1122
+msgid "Are you sure you want to permanently delete puzzle {0}?"
+msgstr "Are you sure you want to permanently delete puzzle {0}?"
+
+#: src/main/webapp/jsp/admin_puzzle_management.jsp:1126
+msgid "Delete Puzzle"
+msgstr "Delete Puzzle"
 
 #: src/main/webapp/jsp/admin_puzzle_management.jsp:1127
-msgid "Please enter a title."
-msgstr "Please enter a title."
-
-#: src/main/webapp/jsp/admin_puzzle_management.jsp:1133
-msgid "Description"
-msgstr "Description"
-
-#: src/main/webapp/jsp/admin_puzzle_management.jsp:1135
-msgid "Description"
-msgstr "Description"
-
-#: src/main/webapp/jsp/admin_puzzle_management.jsp:1140
-msgid "Create New Chapter"
-msgstr "Create New Chapter"
-
-#: src/main/webapp/jsp/admin_puzzle_management.jsp:1141
 msgid "Cancel"
 msgstr "Cancel"
 
-#: src/main/webapp/jsp/admin_puzzle_management.jsp:1146
-msgid "Save"
-msgstr "Save"
+#: src/main/webapp/jsp/admin_puzzle_management.jsp:1135
+msgid "Delete"
+msgstr "Delete"
 
-#: src/main/webapp/jsp/admin_puzzle_management.jsp:1168
+#: src/main/webapp/jsp/admin_puzzle_management.jsp:1142
 msgid "Success"
 msgstr "Success"
 
-#: src/main/webapp/jsp/admin_puzzle_management.jsp:1170
+#: src/main/webapp/jsp/admin_puzzle_management.jsp:1144
 msgid "Error"
 msgstr "Error"
 
-#: src/main/webapp/jsp/admin_puzzle_management.jsp:1194
+#: src/main/webapp/jsp/admin_puzzle_management.jsp:1163
+msgid "Title"
+msgstr "Title"
+
+#: src/main/webapp/jsp/admin_puzzle_management.jsp:1165
+msgid "Please enter a title."
+msgstr "Please enter a title."
+
+#: src/main/webapp/jsp/admin_puzzle_management.jsp:1171
+msgid "Description"
+msgstr "Description"
+
+#: src/main/webapp/jsp/admin_puzzle_management.jsp:1173
+msgid "Description"
+msgstr "Description"
+
+#: src/main/webapp/jsp/admin_puzzle_management.jsp:1178
+msgid "Create New Chapter"
+msgstr "Create New Chapter"
+
+#: src/main/webapp/jsp/admin_puzzle_management.jsp:1179
+msgid "Cancel"
+msgstr "Cancel"
+
+#: src/main/webapp/jsp/admin_puzzle_management.jsp:1184
+msgid "Save"
+msgstr "Save"
+
+#: src/main/webapp/jsp/admin_puzzle_management.jsp:1206
+msgid "Success"
+msgstr "Success"
+
+#: src/main/webapp/jsp/admin_puzzle_management.jsp:1208
+msgid "Error"
+msgstr "Error"
+
+#: src/main/webapp/jsp/admin_puzzle_management.jsp:1232
 msgid "Close"
 msgstr "Close"
 
-#: src/main/webapp/jsp/admin_puzzle_management.jsp:1298
+#: src/main/webapp/jsp/admin_puzzle_management.jsp:1336
 msgid "Saving..."
 msgstr "Saving..."
 
-#: src/main/webapp/jsp/admin_puzzle_management.jsp:1303
+#: src/main/webapp/jsp/admin_puzzle_management.jsp:1341
 msgid "Success"
 msgstr "Success"
 
-#: src/main/webapp/jsp/admin_puzzle_management.jsp:1305
+#: src/main/webapp/jsp/admin_puzzle_management.jsp:1343
 msgid "Error"
 msgstr "Error"
 
-#: src/main/webapp/jsp/admin_puzzle_management.jsp:1306
+#: src/main/webapp/jsp/admin_puzzle_management.jsp:1344
 msgid "Could not save changes."
 msgstr "Could not save changes."
 
-#: src/main/webapp/jsp/admin_puzzle_management.jsp:1312
+#: src/main/webapp/jsp/admin_puzzle_management.jsp:1350
 msgid "Save"
 msgstr "Save"
 
-#: src/main/webapp/jsp/admin_puzzle_management.jsp:1339
+#: src/main/webapp/jsp/admin_puzzle_management.jsp:1377
 msgid "Upload Puzzles"
 msgstr "Upload Puzzles"
 
@@ -8155,35 +8187,35 @@ msgstr "mutant"
 msgid "mutant"
 msgstr "mutant"
 
-#: src/main/webapp/jsp/game_components/mutant_explanation.jsp:53
+#: src/main/webapp/jsp/game_components/mutant_explanation.jsp:55
 msgid "Live"
 msgstr "Live"
 
-#: src/main/webapp/jsp/game_components/mutant_explanation.jsp:57
+#: src/main/webapp/jsp/game_components/mutant_explanation.jsp:59
 msgid "Killed"
 msgstr "Killed"
 
-#: src/main/webapp/jsp/game_components/mutant_explanation.jsp:61
+#: src/main/webapp/jsp/game_components/mutant_explanation.jsp:63
 msgid "Claimed Equivalent"
 msgstr "Claimed Equivalent"
 
-#: src/main/webapp/jsp/game_components/mutant_explanation.jsp:65
+#: src/main/webapp/jsp/game_components/mutant_explanation.jsp:67
 msgid "Equivalent"
 msgstr "Equivalent"
 
-#: src/main/webapp/jsp/game_components/mutant_explanation.jsp:70
+#: src/main/webapp/jsp/game_components/mutant_explanation.jsp:72
 msgid "Mutant/Test restrictions:"
 msgstr "Mutant/Test restrictions:"
 
-#: src/main/webapp/jsp/game_components/mutant_explanation.jsp:72
+#: src/main/webapp/jsp/game_components/mutant_explanation.jsp:74
 msgid "Click for more information"
 msgstr "Click for more information"
 
-#: src/main/webapp/jsp/game_components/mutant_explanation.jsp:82
+#: src/main/webapp/jsp/game_components/mutant_explanation.jsp:84
 msgid "Validator Explanation"
 msgstr "Validator Explanation"
 
-#: src/main/webapp/jsp/game_components/test_editor.jsp:34
+#: src/main/webapp/jsp/game_components/test_editor.jsp:35
 msgid "Assertion Library: {0}"
 msgstr "Assertion Library: {0}"
 
@@ -8599,115 +8631,139 @@ msgstr "Privacy Policy"
 msgid "Please add a privacy policy in the system settings."
 msgstr "Please add a privacy policy in the system settings."
 
-#: src/main/webapp/jsp/index.jsp:44
+#: src/main/webapp/jsp/index.jsp:47
 msgid "Welcome to Code Defenders"
 msgstr "Welcome to Code Defenders"
 
-#: src/main/webapp/jsp/index.jsp:54
+#: src/main/webapp/jsp/index.jsp:76
+msgid "Code Defenders Advent Calendar"
+msgstr "Code Defenders Advent Calendar"
+
+#: src/main/webapp/jsp/index.jsp:78
+msgid "You cannot wait until Christmas arrives?"
+msgstr "You cannot wait until Christmas arrives?"
+
+#: src/main/webapp/jsp/index.jsp:79
+msgid "Code Defenders offers you something new for this holiday season:"
+msgstr "Code Defenders offers you something new for this holiday season:"
+
+#: src/main/webapp/jsp/index.jsp:80
+msgid "24 little challenges to shorten the time until Christmas arrives."
+msgstr "24 little challenges to shorten the time until Christmas arrives."
+
+#: src/main/webapp/jsp/index.jsp:83
+msgid "Solve today's puzzle"
+msgstr "Solve today's puzzle"
+
+#: src/main/webapp/jsp/index.jsp:87
+msgid "You will need to log in to open the windows of the advent calendar."
+msgstr "You will need to log in to open the windows of the advent calendar."
+
+#: src/main/webapp/jsp/index.jsp:97
 msgid "Code Defenders Logo"
 msgstr "Code Defenders Logo"
 
-#: src/main/webapp/jsp/index.jsp:57
+#: src/main/webapp/jsp/index.jsp:100
 msgid "Code Defenders"
 msgstr "Code Defenders"
 
-#: src/main/webapp/jsp/index.jsp:58
+#: src/main/webapp/jsp/index.jsp:101
 msgid "A Mutation Testing Game"
 msgstr "A Mutation Testing Game"
 
-#: src/main/webapp/jsp/index.jsp:65
+#: src/main/webapp/jsp/index.jsp:108
 msgid "Log in or Sign up"
 msgstr "Log in or Sign up"
 
-#: src/main/webapp/jsp/index.jsp:111
+#: src/main/webapp/jsp/index.jsp:154
 msgid "Can you kill the mutant?"
 msgstr "Can you kill the mutant?"
 
-#: src/main/webapp/jsp/index.jsp:114
+#: src/main/webapp/jsp/index.jsp:157
 msgid "CodeDefenders is a web-based game about testing code. It turns mutation testing into a simple, competitive challenge between two roles: defenders and attackers."
 msgstr "CodeDefenders is a web-based game about testing code. It turns mutation testing into a simple, competitive challenge between two roles: defenders and attackers."
 
-#: src/main/webapp/jsp/index.jsp:115
+#: src/main/webapp/jsp/index.jsp:158
 msgid "Defenders write tests for a small piece of code, the Class Under Test (CUT). Attackers then change the CUT in tiny ways, creating mutants. If a test fails on a mutant, that mutant is killed. If all tests still pass, the mutant survives and scores for the attacker."
 msgstr "Defenders write tests for a small piece of code, the Class Under Test (CUT). Attackers then change the CUT in tiny ways, creating mutants. If a test fails on a mutant, that mutant is killed. If all tests still pass, the mutant survives and scores for the attacker."
 
-#: src/main/webapp/jsp/index.jsp:122
+#: src/main/webapp/jsp/index.jsp:165
 msgid "Active Battleground Games"
 msgstr "Active Battleground Games"
 
-#: src/main/webapp/jsp/index.jsp:127
+#: src/main/webapp/jsp/index.jsp:170
 msgid "Creator"
 msgstr "Creator"
 
-#: src/main/webapp/jsp/index.jsp:128
+#: src/main/webapp/jsp/index.jsp:171
 msgid "Class"
 msgstr "Class"
 
-#: src/main/webapp/jsp/index.jsp:129
+#: src/main/webapp/jsp/index.jsp:172
 msgid "Attackers"
 msgstr "Attackers"
 
-#: src/main/webapp/jsp/index.jsp:130
+#: src/main/webapp/jsp/index.jsp:173
 msgid "Defenders"
 msgstr "Defenders"
 
-#: src/main/webapp/jsp/index.jsp:131
+#: src/main/webapp/jsp/index.jsp:174
 msgid "Level"
 msgstr "Level"
 
-#: src/main/webapp/jsp/index.jsp:139
+#: src/main/webapp/jsp/index.jsp:182
 msgid "There are currently no open games."
 msgstr "There are currently no open games."
 
-#: src/main/webapp/jsp/index.jsp:160
+#: src/main/webapp/jsp/index.jsp:203
 msgid "Active Melee Games"
 msgstr "Active Melee Games"
 
-#: src/main/webapp/jsp/index.jsp:165
+#: src/main/webapp/jsp/index.jsp:208
 msgid "Creator"
 msgstr "Creator"
 
-#: src/main/webapp/jsp/index.jsp:166
+#: src/main/webapp/jsp/index.jsp:209
 msgid "Class"
 msgstr "Class"
 
-#: src/main/webapp/jsp/index.jsp:167
+#: src/main/webapp/jsp/index.jsp:210
 msgid "Players"
 msgstr "Players"
 
-#: src/main/webapp/jsp/index.jsp:168
+#: src/main/webapp/jsp/index.jsp:211
 msgid "Level"
 msgstr "Level"
 
-#: src/main/webapp/jsp/index.jsp:176
+#: src/main/webapp/jsp/index.jsp:219
 msgid "There are currently no open games."
 msgstr "There are currently no open games."
 
-#: src/main/webapp/jsp/index.jsp:200
+#: src/main/webapp/jsp/index.jsp:243
 msgid "Research"
 msgstr "Research"
 
-#: src/main/webapp/jsp/index.jsp:210
+#: src/main/webapp/jsp/index.jsp:253
 msgid "Use CodeDefenders for your lessons"
 msgstr "Use CodeDefenders for your lessons"
 
-#: src/main/webapp/jsp/index.jsp:212
+#: src/main/webapp/jsp/index.jsp:255
 msgid "CodeDefenders is an open source software developed and maintained at the Chair of Software Engineering&nbsp;II at the University of Passau."
 msgstr "CodeDefenders is an open source software developed and maintained at the Chair of Software Engineering&nbsp;II at the University of Passau."
 
-#: src/main/webapp/jsp/index.jsp:213
+#: src/main/webapp/jsp/index.jsp:256
 msgid "The source code is available along with install instructions on <a href=\"{0}\" rel=\"noopener\" target=\"_blank\" title=\"CodeDefenders repo on GitHub\">GitHub</a>."
 msgstr "The source code is available along with install instructions on <a href=\"{0}\" rel=\"noopener\" target=\"_blank\" title=\"CodeDefenders repo on GitHub\">GitHub</a>."
 
-#: src/main/webapp/jsp/index.jsp:216
+#: src/main/webapp/jsp/index.jsp:259
 msgid "We also provide docker containers for all major releases."
 msgstr "We also provide docker containers for all major releases."
 
-#: src/main/webapp/jsp/index.jsp:217
+#: src/main/webapp/jsp/index.jsp:260
 msgid "You can find links to these containers and more information in our <a href=\"{0}\" rel=\"noopener\" target=\"_blank\" title=\"CodeDefenders Docker README\">docker documentation</a>."
 msgstr "You can find links to these containers and more information in our <a href=\"{0}\" rel=\"noopener\" target=\"_blank\" title=\"CodeDefenders Docker README\">docker documentation</a>."
 
-#: src/main/webapp/jsp/index.jsp:221
+#: src/main/webapp/jsp/index.jsp:264
 msgid "While the public instance at <a href=\"{0}\" title=\"Public CodeDefenders instance\">code-defenders.org</a> is available for everyone to try out CodeDefenders, we strongly recommend setting up a private instance for use in the classroom to ensure a consistent performance."
 msgstr "While the public instance at <a href=\"{0}\" title=\"Public CodeDefenders instance\">code-defenders.org</a> is available for everyone to try out CodeDefenders, we strongly recommend setting up a private instance for use in the classroom to ensure a consistent performance."
 
@@ -8791,143 +8847,143 @@ msgstr "Create an account"
 msgid "Password forgotten"
 msgstr "Password forgotten"
 
-#: src/main/webapp/jsp/login_view.jsp:107
+#: src/main/webapp/jsp/login_view.jsp:109
 msgid "Create a new account"
 msgstr "Create a new account"
 
-#: src/main/webapp/jsp/login_view.jsp:114
+#: src/main/webapp/jsp/login_view.jsp:117
 msgid "Username"
 msgstr "Username"
 
-#: src/main/webapp/jsp/login_view.jsp:116
+#: src/main/webapp/jsp/login_view.jsp:120
 msgid "Username"
 msgstr "Username"
 
-#: src/main/webapp/jsp/login_view.jsp:119
+#: src/main/webapp/jsp/login_view.jsp:123
 msgid "Please enter a valid username."
 msgstr "Please enter a valid username."
 
-#: src/main/webapp/jsp/login_view.jsp:122
+#: src/main/webapp/jsp/login_view.jsp:126
 msgid "3-20 alphanumerics starting with a lowercase letter (a-z), no space or special characters."
 msgstr "3-20 alphanumerics starting with a lowercase letter (a-z), no space or special characters."
 
-#: src/main/webapp/jsp/login_view.jsp:127
+#: src/main/webapp/jsp/login_view.jsp:131
 msgid "Email"
 msgstr "Email"
 
-#: src/main/webapp/jsp/login_view.jsp:129
+#: src/main/webapp/jsp/login_view.jsp:133
 msgid "Email"
 msgstr "Email"
 
-#: src/main/webapp/jsp/login_view.jsp:132
+#: src/main/webapp/jsp/login_view.jsp:136
 msgid "Please enter a valid email address."
 msgstr "Please enter a valid email address."
 
-#: src/main/webapp/jsp/login_view.jsp:139
-msgid "Password"
-msgstr "Password"
-
-#: src/main/webapp/jsp/login_view.jsp:141
+#: src/main/webapp/jsp/login_view.jsp:143
 msgid "Password"
 msgstr "Password"
 
 #: src/main/webapp/jsp/login_view.jsp:145
+msgid "Password"
+msgstr "Password"
+
+#: src/main/webapp/jsp/login_view.jsp:150
 msgid "Please enter a valid password."
 msgstr "Please enter a valid password."
 
-#: src/main/webapp/jsp/login_view.jsp:151
+#: src/main/webapp/jsp/login_view.jsp:157
 msgid "Confirm Password"
 msgstr "Confirm Password"
 
-#: src/main/webapp/jsp/login_view.jsp:154
+#: src/main/webapp/jsp/login_view.jsp:160
 msgid "Please confirm your password."
 msgstr "Please confirm your password."
 
-#: src/main/webapp/jsp/login_view.jsp:157
+#: src/main/webapp/jsp/login_view.jsp:163
 msgid "min. {0} alphanumeric characters, no whitespace or special characters."
 msgstr "min. {0} alphanumeric characters, no whitespace or special characters."
 
-#: src/main/webapp/jsp/login_view.jsp:166
+#: src/main/webapp/jsp/login_view.jsp:172
 msgid "Close"
 msgstr "Close"
 
-#: src/main/webapp/jsp/login_view.jsp:167
+#: src/main/webapp/jsp/login_view.jsp:173
 msgid "Create Account"
 msgstr "Create Account"
 
-#: src/main/webapp/jsp/login_view.jsp:204
+#: src/main/webapp/jsp/login_view.jsp:214
 msgid "Reset your password"
 msgstr "Reset your password"
 
-#: src/main/webapp/jsp/login_view.jsp:211
+#: src/main/webapp/jsp/login_view.jsp:222
 msgid "Username"
 msgstr "Username"
 
-#: src/main/webapp/jsp/login_view.jsp:213
+#: src/main/webapp/jsp/login_view.jsp:224
 msgid "Username"
 msgstr "Username"
 
-#: src/main/webapp/jsp/login_view.jsp:216
+#: src/main/webapp/jsp/login_view.jsp:227
 msgid "Please enter your username."
 msgstr "Please enter your username."
 
-#: src/main/webapp/jsp/login_view.jsp:221
+#: src/main/webapp/jsp/login_view.jsp:232
 msgid "Email"
 msgstr "Email"
 
-#: src/main/webapp/jsp/login_view.jsp:223
+#: src/main/webapp/jsp/login_view.jsp:235
 msgid "Email"
 msgstr "Email"
 
-#: src/main/webapp/jsp/login_view.jsp:226
+#: src/main/webapp/jsp/login_view.jsp:238
 msgid "Please enter your email address."
 msgstr "Please enter your email address."
 
-#: src/main/webapp/jsp/login_view.jsp:232
+#: src/main/webapp/jsp/login_view.jsp:244
 msgid "This will send a mail with a link to change your password to your email account."
 msgstr "This will send a mail with a link to change your password to your email account."
 
-#: src/main/webapp/jsp/login_view.jsp:240
+#: src/main/webapp/jsp/login_view.jsp:252
 msgid "Close"
 msgstr "Close"
 
-#: src/main/webapp/jsp/login_view.jsp:241
+#: src/main/webapp/jsp/login_view.jsp:253
 msgid "Reset Password"
 msgstr "Reset Password"
 
-#: src/main/webapp/jsp/login_view.jsp:270
+#: src/main/webapp/jsp/login_view.jsp:284
 msgid "Reset your password"
 msgstr "Reset your password"
 
-#: src/main/webapp/jsp/login_view.jsp:279
+#: src/main/webapp/jsp/login_view.jsp:294
 msgid "Password"
 msgstr "Password"
 
-#: src/main/webapp/jsp/login_view.jsp:281
+#: src/main/webapp/jsp/login_view.jsp:296
 msgid "Password"
 msgstr "Password"
 
-#: src/main/webapp/jsp/login_view.jsp:285
+#: src/main/webapp/jsp/login_view.jsp:301
 msgid "Please enter a valid password."
 msgstr "Please enter a valid password."
 
-#: src/main/webapp/jsp/login_view.jsp:292
+#: src/main/webapp/jsp/login_view.jsp:309
 msgid "Confirm Password"
 msgstr "Confirm Password"
 
-#: src/main/webapp/jsp/login_view.jsp:295
+#: src/main/webapp/jsp/login_view.jsp:312
 msgid "Please confirm your password."
 msgstr "Please confirm your password."
 
-#: src/main/webapp/jsp/login_view.jsp:298
+#: src/main/webapp/jsp/login_view.jsp:315
 msgid "{0}-20 alphanumeric characters, no whitespace or special characters."
 msgstr "{0}-20 alphanumeric characters, no whitespace or special characters."
 
-#: src/main/webapp/jsp/login_view.jsp:307
+#: src/main/webapp/jsp/login_view.jsp:324
 msgid "Close"
 msgstr "Close"
 
-#: src/main/webapp/jsp/login_view.jsp:308
+#: src/main/webapp/jsp/login_view.jsp:325
 msgid "Change Password"
 msgstr "Change Password"
 
@@ -9623,155 +9679,171 @@ msgstr "Close"
 msgid "Puzzle: "
 msgstr "Puzzle: "
 
-#: src/main/webapp/jsp/puzzle/attacker_view.jsp:106
-msgid "Puzzle: {0}"
-msgstr "Puzzle: {0}"
-
-#: src/main/webapp/jsp/puzzle/attacker_view.jsp:120
+#: src/main/webapp/jsp/puzzle/attacker_view.jsp:125
 msgid "Congratulations!"
 msgstr "Congratulations!"
 
-#: src/main/webapp/jsp/puzzle/attacker_view.jsp:121
+#: src/main/webapp/jsp/puzzle/attacker_view.jsp:126
 msgid "Your mutant solved the puzzle. {0}"
 msgstr "Your mutant solved the puzzle. {0}"
 
-#: src/main/webapp/jsp/puzzle/attacker_view.jsp:129
+#: src/main/webapp/jsp/puzzle/attacker_view.jsp:139
 msgid "Solving mutant"
 msgstr "Solving mutant"
 
-#: src/main/webapp/jsp/puzzle/attacker_view.jsp:133
+#: src/main/webapp/jsp/puzzle/attacker_view.jsp:143
 msgid "solving mutant"
 msgstr "solving mutant"
 
-#: src/main/webapp/jsp/puzzle/attacker_view.jsp:156
+#: src/main/webapp/jsp/puzzle/attacker_view.jsp:166
 msgid "JUnit Tests"
 msgstr "JUnit Tests"
 
-#: src/main/webapp/jsp/puzzle/attacker_view.jsp:168
+#: src/main/webapp/jsp/puzzle/attacker_view.jsp:178
 msgid "Class under test"
 msgstr "Class under test"
 
-#: src/main/webapp/jsp/puzzle/attacker_view.jsp:171
+#: src/main/webapp/jsp/puzzle/attacker_view.jsp:181
 msgid "Create a mutant here"
 msgstr "Create a mutant here"
 
-#: src/main/webapp/jsp/puzzle/attacker_view.jsp:180
+#: src/main/webapp/jsp/puzzle/attacker_view.jsp:190
 msgid "Reset"
 msgstr "Reset"
 
-#: src/main/webapp/jsp/puzzle/defender_view.jsp:51
+#: src/main/webapp/jsp/puzzle/defender_view.jsp:52
 msgid "Puzzle"
 msgstr "Puzzle"
 
-#: src/main/webapp/jsp/puzzle/defender_view.jsp:119
+#: src/main/webapp/jsp/puzzle/defender_view.jsp:125
 msgid "Congratulations!"
 msgstr "Congratulations!"
 
-#: src/main/webapp/jsp/puzzle/defender_view.jsp:120
+#: src/main/webapp/jsp/puzzle/defender_view.jsp:126
 msgid "Your test solved the puzzle. {0}"
 msgstr "Your test solved the puzzle. {0}"
 
-#: src/main/webapp/jsp/puzzle/defender_view.jsp:127
+#: src/main/webapp/jsp/puzzle/defender_view.jsp:138
 msgid "Class Under Test"
 msgstr "Class Under Test"
 
-#: src/main/webapp/jsp/puzzle/defender_view.jsp:140
+#: src/main/webapp/jsp/puzzle/defender_view.jsp:151
 msgid "Solving JUnit Test"
 msgstr "Solving JUnit Test"
 
-#: src/main/webapp/jsp/puzzle/defender_view.jsp:143
+#: src/main/webapp/jsp/puzzle/defender_view.jsp:154
 msgid "Write a new JUnit test here"
 msgstr "Write a new JUnit test here"
 
-#: src/main/webapp/jsp/puzzle/defender_view.jsp:149
+#: src/main/webapp/jsp/puzzle/defender_view.jsp:161
 msgid "Defend"
 msgstr "Defend"
 
-#: src/main/webapp/jsp/puzzle/defender_view.jsp:188
+#: src/main/webapp/jsp/puzzle/defender_view.jsp:200
 msgid "JUnit Tests"
 msgstr "JUnit Tests"
 
-#: src/main/webapp/jsp/puzzle/equivalence_view.jsp:125
+#: src/main/webapp/jsp/puzzle/equivalence_view.jsp:129
 msgid "Congratulations!"
 msgstr "Congratulations!"
 
-#: src/main/webapp/jsp/puzzle/equivalence_view.jsp:128
+#: src/main/webapp/jsp/puzzle/equivalence_view.jsp:132
 msgid "This mutant is equivalent to the class under test."
 msgstr "This mutant is equivalent to the class under test."
 
-#: src/main/webapp/jsp/puzzle/equivalence_view.jsp:131
+#: src/main/webapp/jsp/puzzle/equivalence_view.jsp:135
 msgid "Your test killed the mutant flagged as equivalent."
 msgstr "Your test killed the mutant flagged as equivalent."
 
-#: src/main/webapp/jsp/puzzle/equivalence_view.jsp:142
+#: src/main/webapp/jsp/puzzle/equivalence_view.jsp:151
 msgid "Mutant {0} automatically claimed equivalent"
 msgstr "Mutant {0} automatically claimed equivalent"
 
-#: src/main/webapp/jsp/puzzle/equivalence_view.jsp:147
+#: src/main/webapp/jsp/puzzle/equivalence_view.jsp:156
 msgid "Diff"
 msgstr "Diff"
 
-#: src/main/webapp/jsp/puzzle/equivalence_view.jsp:175
+#: src/main/webapp/jsp/puzzle/equivalence_view.jsp:184
 msgid "The mutant is equivalent!"
 msgstr "The mutant is equivalent!"
 
-#: src/main/webapp/jsp/puzzle/equivalence_view.jsp:176
+#: src/main/webapp/jsp/puzzle/equivalence_view.jsp:185
 msgid "The mutant was accepted as equivalent"
 msgstr "The mutant was accepted as equivalent"
 
-#: src/main/webapp/jsp/puzzle/equivalence_view.jsp:179
+#: src/main/webapp/jsp/puzzle/equivalence_view.jsp:188
 msgid "Not equivalent! Your killing test:"
 msgstr "Not equivalent! Your killing test:"
 
-#: src/main/webapp/jsp/puzzle/equivalence_view.jsp:185
+#: src/main/webapp/jsp/puzzle/equivalence_view.jsp:194
 msgid "Not equivalent? Write a killing test here:"
 msgstr "Not equivalent? Write a killing test here:"
 
-#: src/main/webapp/jsp/puzzle/equivalence_view.jsp:197
+#: src/main/webapp/jsp/puzzle/equivalence_view.jsp:206
 msgid "Accept As Equivalent"
 msgstr "Accept As Equivalent"
 
-#: src/main/webapp/jsp/puzzle/equivalence_view.jsp:200
+#: src/main/webapp/jsp/puzzle/equivalence_view.jsp:209
 msgid "Submit Killing Test"
 msgstr "Submit Killing Test"
 
-#: src/main/webapp/jsp/puzzle/equivalence_view.jsp:209
+#: src/main/webapp/jsp/puzzle/equivalence_view.jsp:218
 msgid "Are you sure that this mutant is equivalent and cannot be killed?"
 msgstr "Are you sure that this mutant is equivalent and cannot be killed?"
 
-#: src/main/webapp/jsp/puzzle/equivalence_view.jsp:230
+#: src/main/webapp/jsp/puzzle/equivalence_view.jsp:239
 msgid "Class Under Test"
 msgstr "Class Under Test"
 
-#: src/main/webapp/jsp/puzzle/equivalence_view.jsp:248
+#: src/main/webapp/jsp/puzzle/equivalence_view.jsp:257
 msgid "JUnit Tests"
 msgstr "JUnit Tests"
 
-#: src/main/webapp/jsp/puzzle/puzzle_overview.jsp:37
+#: src/main/webapp/jsp/puzzle/puzzle_overview.jsp:36
 msgid "Puzzles"
 msgstr "Puzzles"
 
-#: src/main/webapp/jsp/puzzle/puzzle_overview.jsp:54
+#: src/main/webapp/jsp/puzzle/puzzle_overview.jsp:53
 msgid "Preview Image Puzzle Game"
 msgstr "Preview Image Puzzle Game"
 
-#: src/main/webapp/jsp/puzzle/puzzle_overview.jsp:73
+#: src/main/webapp/jsp/puzzle/puzzle_overview.jsp:72
 msgid "Next puzzle:"
 msgstr "Next puzzle:"
 
-#: src/main/webapp/jsp/puzzle/puzzle_overview.jsp:82
+#: src/main/webapp/jsp/puzzle/puzzle_overview.jsp:81
 msgid "There are currently no puzzles available."
 msgstr "There are currently no puzzles available."
 
-#: src/main/webapp/jsp/puzzle/puzzle_overview.jsp:104
+#: src/main/webapp/jsp/puzzle/puzzle_overview.jsp:103
 msgid "This puzzle is locked."
 msgstr "This puzzle is locked."
 
-#: src/main/webapp/jsp/puzzle/puzzle_overview.jsp:130
+#: src/main/webapp/jsp/puzzle/puzzle_overview.jsp:132
 msgid "Puzzle solved in {0} attempt."
 msgstr "Puzzle solved in {0} attempt."
 
-#: src/main/webapp/jsp/puzzle/puzzle_overview.jsp:130
+#: src/main/webapp/jsp/puzzle/puzzle_overview.jsp:132
+msgid "Puzzle solved in {0} attempts."
+msgstr "Puzzle solved in {0} attempts."
+
+#: src/main/webapp/jsp/puzzle/seasonal_chapters.jsp:30
+msgid "Advent Calendar"
+msgstr "Advent Calendar"
+
+#: src/main/webapp/jsp/puzzle/seasonal_chapters.jsp:39
+msgid "There are currently no seasonal chapters available."
+msgstr "There are currently no seasonal chapters available."
+
+#: src/main/webapp/jsp/puzzle/seasonal_chapters.jsp:65
+msgid "This puzzle is locked."
+msgstr "This puzzle is locked."
+
+#: src/main/webapp/jsp/puzzle/seasonal_chapters.jsp:102
+msgid "Puzzle solved in {0} attempt."
+msgstr "Puzzle solved in {0} attempt."
+
+#: src/main/webapp/jsp/puzzle/seasonal_chapters.jsp:102
 msgid "Puzzle solved in {0} attempts."
 msgstr "Puzzle solved in {0} attempts."
 
@@ -11964,8 +12036,8 @@ msgid "A chapter also contains a single chapter.properties file with the chapter
 msgstr "A chapter also contains a single chapter.properties file with the chapter title and description:"
 
 #: src/main/webapp/WEB-INF/tags/import_puzzle_chapter_explanation.tag:59
-msgid "# Title of the chapter.\ntitle=Puzzle 1\n\n# Description of the chapter.\ndescription=Puzzles of easy difficulty"
-msgstr "# Title of the chapter.\ntitle=Puzzle 1\n\n# Description of the chapter.\ndescription=Puzzles of easy difficulty"
+msgid "# Title of the chapter.\ntitle=Puzzle 1\n\n# Description of the chapter.\ndescription=Puzzles of easy difficulty\n\n# Optional start date for a seasonal chapter (MM-dd).\n# Remove or leave blank if the chapter should be always available.\nstartDate=12-01\n\n# Optional duration for seasonal availability in days (defaults to 30).\ndaysAvailable=30\n\n# Optional HTML displayed after the final puzzle is solved.\n# completionText=Thanks for completing this chapter!"
+msgstr "# Title of the chapter.\ntitle=Puzzle 1\n\n# Description of the chapter.\ndescription=Puzzles of easy difficulty\n\n# Optional start date for a seasonal chapter (MM-dd).\n# Remove or leave blank if the chapter should be always available.\nstartDate=12-01\n\n# Optional duration for seasonal availability in days (defaults to 30).\ndaysAvailable=30\n\n# Optional HTML displayed after the final puzzle is solved.\n# completionText=Thanks for completing this chapter!"
 
 #: src/main/webapp/WEB-INF/tags/import_puzzle_explanation.tag:25
 msgid "The file tree below shows the file structure for a puzzle."
@@ -12012,8 +12084,8 @@ msgid "The text area below shows the supported properties for puzzles:"
 msgstr "The text area below shows the supported properties for puzzles:"
 
 #: src/main/webapp/WEB-INF/tags/import_puzzle_properties_explanation.tag:29
-msgid "# Type of the puzzle. Can be ATTACKER or DEFENDER."
-msgstr "# Type of the puzzle. Can be ATTACKER or DEFENDER."
+msgid "# Type of the puzzle. Can be ATTACKER, DEFENDER, or EQUIVALENCE."
+msgstr "# Type of the puzzle. Can be ATTACKER, DEFENDER, or EQUIVALENCE."
 
 #: src/main/webapp/WEB-INF/tags/import_puzzle_properties_explanation.tag:32
 msgid "# Title of the puzzle."
@@ -12036,20 +12108,28 @@ msgid "# HARD hides tests from attacker players and hides mutants from defender 
 msgstr "# HARD hides tests from attacker players and hides mutants from defender players."
 
 #: src/main/webapp/WEB-INF/tags/import_puzzle_properties_explanation.tag:43
-msgid "# (Optional) The fist line of the CUT that attackers are allowed to edit (inclusive)."
-msgstr "# (Optional) The fist line of the CUT that attackers are allowed to edit (inclusive)."
+msgid "# (Only for attacker puzzles) The fist line of the CUT that attackers are allowed to edit (inclusive)."
+msgstr "# (Only for attacker puzzles) The fist line of the CUT that attackers are allowed to edit (inclusive)."
 
 #: src/main/webapp/WEB-INF/tags/import_puzzle_properties_explanation.tag:44
-msgid "# This is ignored for DEFENDER puzzles."
-msgstr "# This is ignored for DEFENDER puzzles."
+msgid "# This is ignored for DEFENDER/EQUIVALENCE puzzles."
+msgstr "# This is ignored for DEFENDER/EQUIVALENCE puzzles."
 
 #: src/main/webapp/WEB-INF/tags/import_puzzle_properties_explanation.tag:47
-msgid "# (Optional) The fist last of the CUT, that attackers are allowed to edit (inclusive)."
-msgstr "# (Optional) The fist last of the CUT, that attackers are allowed to edit (inclusive)."
+msgid "# (Only for attacker puzzles) The fist last of the CUT, that attackers are allowed to edit (inclusive)."
+msgstr "# (Only for attacker puzzles) The fist last of the CUT, that attackers are allowed to edit (inclusive)."
 
 #: src/main/webapp/WEB-INF/tags/import_puzzle_properties_explanation.tag:48
-msgid "# This is ignored for DEFENDER puzzles."
-msgstr "# This is ignored for DEFENDER puzzles."
+msgid "# This is ignored for DEFENDER/EQUIVALENCE puzzles."
+msgstr "# This is ignored for DEFENDER/EQUIVALENCE puzzles."
+
+#: src/main/webapp/WEB-INF/tags/import_puzzle_properties_explanation.tag:51
+msgid "# (Only for equivalence puzzles) Whether the flagged mutant is equivalent to the CUT or not."
+msgstr "# (Only for equivalence puzzles) Whether the flagged mutant is equivalent to the CUT or not."
+
+#: src/main/webapp/WEB-INF/tags/import_puzzle_properties_explanation.tag:52
+msgid "# This is ignored for ATTACKER/DEFENDER puzzles."
+msgstr "# This is ignored for ATTACKER/DEFENDER puzzles."
 
 #: src/main/webapp/WEB-INF/tags/js_init.tag:80
 msgid "Defender"
@@ -12455,59 +12535,59 @@ msgstr "Use the test editor to write a JUnit test that passes on the original cl
 msgid "If the mutant survives, use the feedback to narrow down the change: no relevant coverage, the mutated method covered, or the changed line covered. Select an attempt to see its test and coverage, then refine your next test. You have six attempts."
 msgstr "If the mutant survives, use the feedback to narrow down the change: no relevant coverage, the mutated method covered, or the changed line covered. Select an attempt to see its test and coverage, then refine your next test. You have six attempts."
 
-#: src/main/webapp/WEB-INF/tags/navbar.tag:47
+#: src/main/webapp/WEB-INF/tags/navbar.tag:48
 msgid "Code Defenders"
 msgstr "Code Defenders"
 
-#: src/main/webapp/WEB-INF/tags/navbar.tag:62
+#: src/main/webapp/WEB-INF/tags/navbar.tag:63
 msgid "Multiplayer"
 msgstr "Multiplayer"
 
-#: src/main/webapp/WEB-INF/tags/navbar.tag:66
+#: src/main/webapp/WEB-INF/tags/navbar.tag:67
 msgid "Games"
 msgstr "Games"
 
-#: src/main/webapp/WEB-INF/tags/navbar.tag:68
+#: src/main/webapp/WEB-INF/tags/navbar.tag:69
 msgid "Classrooms"
 msgstr "Classrooms"
 
-#: src/main/webapp/WEB-INF/tags/navbar.tag:71
+#: src/main/webapp/WEB-INF/tags/navbar.tag:72
 msgid "History"
 msgstr "History"
 
-#: src/main/webapp/WEB-INF/tags/navbar.tag:73
+#: src/main/webapp/WEB-INF/tags/navbar.tag:74
 msgid "Leaderboard"
 msgstr "Leaderboard"
 
-#: src/main/webapp/WEB-INF/tags/navbar.tag:82
+#: src/main/webapp/WEB-INF/tags/navbar.tag:83
 msgid "Mutle"
 msgstr "Mutle"
 
-#: src/main/webapp/WEB-INF/tags/navbar.tag:90
+#: src/main/webapp/WEB-INF/tags/navbar.tag:101
 msgid "Admin"
 msgstr "Admin"
 
-#: src/main/webapp/WEB-INF/tags/navbar.tag:104
+#: src/main/webapp/WEB-INF/tags/navbar.tag:115
 msgid "Profile"
 msgstr "Profile"
 
-#: src/main/webapp/WEB-INF/tags/navbar.tag:106
+#: src/main/webapp/WEB-INF/tags/navbar.tag:117
 msgid "Account"
 msgstr "Account"
 
-#: src/main/webapp/WEB-INF/tags/navbar.tag:108
+#: src/main/webapp/WEB-INF/tags/navbar.tag:119
 msgid "Help"
 msgstr "Help"
 
-#: src/main/webapp/WEB-INF/tags/navbar.tag:110
+#: src/main/webapp/WEB-INF/tags/navbar.tag:121
 msgid "Logout"
 msgstr "Logout"
 
-#: src/main/webapp/WEB-INF/tags/navbar.tag:127
+#: src/main/webapp/WEB-INF/tags/navbar.tag:138
 msgid "Language"
 msgstr "Language"
 
-#: src/main/webapp/WEB-INF/tags/navbar.tag:151
+#: src/main/webapp/WEB-INF/tags/navbar.tag:162
 msgid "Login"
 msgstr "Login"
 
@@ -12531,19 +12611,19 @@ msgstr "Puzzle Overview: See all puzzles and your progress."
 msgid "Overview"
 msgstr "Overview"
 
-#: src/main/webapp/WEB-INF/tags/puzzle_navigation.tag:52
+#: src/main/webapp/WEB-INF/tags/puzzle_navigation.tag:53
 msgid "Next puzzle: {0}, {1}"
 msgstr "Next puzzle: {0}, {1}"
 
-#: src/main/webapp/WEB-INF/tags/puzzle_navigation.tag:54
+#: src/main/webapp/WEB-INF/tags/puzzle_navigation.tag:55
 msgid "Play next puzzle"
 msgstr "Play next puzzle"
 
-#: src/main/webapp/WEB-INF/tags/puzzle_navigation.tag:59
+#: src/main/webapp/WEB-INF/tags/puzzle_navigation.tag:60
 msgid "There are currently no puzzles available."
 msgstr "There are currently no puzzles available."
 
-#: src/main/webapp/WEB-INF/tags/puzzle_navigation.tag:86
+#: src/main/webapp/WEB-INF/tags/puzzle_navigation.tag:88
 msgid "This puzzle is locked."
 msgstr "This puzzle is locked."
 
