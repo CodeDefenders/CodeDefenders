@@ -135,13 +135,13 @@
 
             <div class="row">
                 <div class="col-xl-6 col-12">
-                    <c:if test="${game.state == GameState.SOLVED}">
+                    <c:if test="${game.state == GameState.SOLVED && game.solvingMutant.present}">
                         <div class="game-component-header"><h3>${i18n.tr('Solving mutant')}</h3></div>
                         <div class="card mb-3">
                             <div class="card-body p-0 codemirror-expand">
                                 <!-- solved attacker games have exactly one alive mutant = the solving mutant -->
                                 <pre class="m-0"><textarea id="solving-mutant-code" title="${i18n.tr('solving mutant')}"
-                                >${game.aliveMutants[0].HTMLEscapedPatchString}</textarea></pre>
+                                >${game.solvingMutant.get().HTMLEscapedPatchString}</textarea></pre>
                             </div>
                         </div>
                         <script type="module">

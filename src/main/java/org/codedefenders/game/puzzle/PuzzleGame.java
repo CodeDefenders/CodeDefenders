@@ -19,8 +19,10 @@
 package org.codedefenders.game.puzzle;
 
 import java.util.List;
+import java.util.Optional;
 import java.util.stream.Collectors;
 
+import org.codedefenders.dto.MutantDTO;
 import org.codedefenders.game.AbstractGame;
 import org.codedefenders.game.GameClass;
 import org.codedefenders.game.GameLevel;
@@ -30,7 +32,9 @@ import org.codedefenders.game.Mutant;
 import org.codedefenders.game.Role;
 import org.codedefenders.game.Test;
 import org.codedefenders.persistence.database.GameRepository;
+import org.codedefenders.persistence.database.PlayerRepository;
 import org.codedefenders.persistence.database.PuzzleRepository;
+import org.codedefenders.persistence.database.TestRepository;
 import org.codedefenders.util.CDIUtil;
 import org.codedefenders.util.Constants;
 import org.codedefenders.validation.code.MutantValidationRuleSet;
@@ -240,5 +244,21 @@ public class PuzzleGame extends AbstractGame {
         return creatorId == userId
                 || userId == DUMMY_ATTACKER_USER_ID && getActiveRole() == Role.DEFENDER
                 || userId == DUMMY_DEFENDER_USER_ID && getActiveRole() == Role.ATTACKER;
+    }
+
+    public Optional<Mutant> getSolvingMutant() {
+        if (type != PuzzleType.ATTACKER) {
+            throw new RuntimeException("Trying to get a solving mutant for puzzle of type " + type);
+        }
+        int playerId = CDIUtil.getBeanFromCDI(PlayerRepository.class).getPlayerIdForUserAndGame(creatorId, id);
+        for (Mutant m : getMutants()) {
+            if (!m.isAlive()) {
+                Test killingTest = CDIUtil.getBeanFromCDI(TestRepository.class).getKillingTestForMutantId(m.getId());
+                if (killingTest.getPlayerId() == playerId) {
+                    return Optional.of(m);
+                }
+            }
+        }
+        return Optional.empty();
     }
 }
