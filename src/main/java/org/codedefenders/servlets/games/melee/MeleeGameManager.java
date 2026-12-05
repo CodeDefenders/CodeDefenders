@@ -252,16 +252,8 @@ public class MeleeGameManager extends HttpServlet {
         }
 
         // Check is there is a pending equivalence duel for this user.
-        game.getMutantsMarkedEquivalentPending().stream().filter(m -> m.getPlayerId() == playerId).findFirst()
-                .ifPresent(mutant -> {
-                    // TODO Check if this is really based on role...
-                    int defenderId = mutantRepo.getEquivalentDefenderId(mutant);
-                    Optional<SimpleUser> defender = userService.getSimpleUserByPlayerId(defenderId);
-                    // TODO This should be a better name
-                    request.setAttribute("equivDefender", defender.orElse(null));
-                    request.setAttribute("equivMutant", mutant);
-                    request.setAttribute("openEquivalenceDuel", true);
-                });
+
+        final boolean hasOpenEquivDuels = gameManagingUtils.prepareOpenEquivDuels(game, playerId, request);
 
         request.setAttribute("game", game);
         request.setAttribute("playerId", playerId);
@@ -287,7 +279,6 @@ public class MeleeGameManager extends HttpServlet {
 
         final boolean isGameClosed = game.getState() == GameState.FINISHED
                 || game.getState() == GameState.ACTIVE && gameRepo.isGameExpired(gameId);
-        final boolean hasOpenEquivDuels = !game.getMutantsMarkedEquivalentPending().isEmpty();
         final String jspPath = isGameClosed
                 ? (hasOpenEquivDuels ? Constants.CLOSING_VIEW_JSP : Constants.MELEE_DETAILS_VIEW_JSP)
                 : Constants.MELEE_GAME_VIEW_JSP;
@@ -656,65 +647,6 @@ public class MeleeGameManager extends HttpServlet {
             return;
         }
 
-        /*
-                MutantSubmittedEvent mse = new MutantSubmittedEvent();
-        mse.setGameId(game.getId());
-        mse.setUserId(login.getUserId());
-        notificationService.post(mse);
-
-        // Do the validation even before creating the mutant
-        I18n i18n = i18nService.getI18n(user.getId());
-        MutantValidationRuleSet codeValidatorLevel = game.getMutantValidatorLevel();
-        CodeValidationResult validationResult = mutantValidator.validateMutant(game.getCUT().getSourceCode(),
-                mutantText, codeValidatorLevel, i18n);
-        boolean validationSuccess = validationResult.isValid();
-
-        MutantValidatedEvent mve = new MutantValidatedEvent();
-        mve.setGameId(game.getId());
-        mve.setUserId(login.getUserId());
-        mve.setSuccess(validationSuccess);
-        notificationService.post(mve);
-
-        if (!validationSuccess) {
-            // Mutant is either the same as the CUT or it contains invalid code
-            messages.add(validationResult.getMessage(i18n)).alert();
-            response.sendRedirect(url.forPath(Paths.MELEE_GAME) + "?gameId=" + game.getId());
-            return;
-        }
-
-        Mutant existingMutant = gameManagingUtils.existingMutant(game.getId(), mutantText);
-        boolean duplicateCheckSuccess = existingMutant == null; // || existingMutant.getPlayerId() != playerId;
-        // TODO: Why allow duplicate mutants from different creators?
-        // Currently not possible because of database constraint
-        // See also: Issue #675
-
-        MutantDuplicateCheckedEvent mdce = new MutantDuplicateCheckedEvent();
-        mdce.setGameId(game.getId());
-        mdce.setUserId(login.getUserId());
-        mdce.setSuccess(duplicateCheckSuccess);
-        mdce.setDuplicateId(duplicateCheckSuccess ? null : existingMutant.getId());
-        notificationService.post(mdce);
-
-        if (!duplicateCheckSuccess) {
-            messages.add(MUTANT_DUPLICATED_MESSAGE);
-            TargetExecution existingMutantTarget = TargetExecutionDAO.getTargetExecutionForMutant(existingMutant,
-                    TargetExecution.Target.COMPILE_MUTANT);
-            if (existingMutantTarget != null && existingMutantTarget.status != TargetExecution.Status.SUCCESS
-                    && existingMutantTarget.message != null && !existingMutantTarget.message.isEmpty()) {
-                // We escape the content of the message for new tests since user can embed there
-                // anything
-                String escapedHtml = StringEscapeUtils.escapeHtml4(existingMutantTarget.message);
-                // Extract the line numbers of the errors
-                List<Integer> errorLines = GameManagingUtils.extractErrorLines(existingMutantTarget.message);
-                // Store them in the session so they can be picked up later
-                previousSubmission.setErrorLines(errorLines);
-                // We introduce our decoration
-                String decorate = GameManagingUtils.decorateWithLinksToCode(escapedHtml, false, true);
-                messages.add(decorate).escape(false);
-            }
-            previousSubmission.setMutantCode(mutantText);
-         */
-
         GameManagingUtils.CreateBattlegroundMutantResult result;
         try {
             result = gameManagingUtils.createMeleeMutant(game, login.getUserId(), mutantText);
@@ -765,44 +697,6 @@ public class MeleeGameManager extends HttpServlet {
 
         messages.add(decorate).escape(false).alert();
     }
-/*
-        messages.add(MUTANT_COMPILED_MESSAGE);
-        final String notificationMsg = user.getName() + " created a mutant.";
-        // TODO Do we need to create a special message: PLAYER_MUTANT_CREATED?
-        Event notif = new Event(-1, game.getId(), user.getId(), notificationMsg, EventType.PLAYER_MUTANT_CREATED,
-                EventStatus.GAME, new Timestamp(System.currentTimeMillis() - 1000));
-        eventDAO.insert(notif);
-
-        messages.add(mutationTester.runAllTestsOnMeleeMutant(game, newMutant));
-        game.update();
-
-        MutantTestedEvent mte = new MutantTestedEvent();
-        mte.setGameId(game.getId());
-        mte.setUserId(login.getUserId());
-        mte.setMutantId(newMutant.getId());
-        notificationService.post(mte);
-
-        if (game.isCapturePlayersIntention()) {
-            AttackerIntention intention = AttackerIntention.fromString(request.getParameter("attacker_intention"));
-            // This parameter is required !
-            if (intention == null) {
-                messages.add(Constants.MUTANT_MISSING_INTENTION);
-                previousSubmission.setMutantCode(mutantText);
-                response.sendRedirect(url.forPath(Paths.MELEE_GAME) + "?gameId=" + game.getId());
-                return;
-            }
-            collectAttackerIntentions(newMutant, intention);
-        }
-        // Clean the mutated code only if mutant is accepted
-        previousSubmission.clear();
-
-        gameManagingUtils.notifyPlayersOnMutantAdded(newMutant, game);
-
-        logger.info("Successfully created mutant {} ", newMutant.getId());
-        response.sendRedirect(url.forPath(Paths.MELEE_GAME) + "?gameId=" + game.getId());
-    }
- */
-
 
 
     @SuppressWarnings("Duplicates")

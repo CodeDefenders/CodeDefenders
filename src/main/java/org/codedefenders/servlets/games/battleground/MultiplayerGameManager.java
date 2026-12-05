@@ -40,7 +40,6 @@ import org.codedefenders.beans.message.MessagesBean;
 import org.codedefenders.configuration.Configuration;
 import org.codedefenders.database.EventDAO;
 import org.codedefenders.database.UncheckedSQLException;
-import org.codedefenders.dto.SimpleUser;
 import org.codedefenders.execution.AntRunner.ExecutionLimitException;
 import org.codedefenders.game.AbstractGame;
 import org.codedefenders.game.GameState;
@@ -208,26 +207,13 @@ public class MultiplayerGameManager extends HttpServlet {
             }
         }
 
-        final int playerIdFinal = playerId;
-        // check is there is a pending equivalence duel for the user.
-        game.getMutantsMarkedEquivalentPending()
-                .stream()
-                .filter(m -> m.getPlayerId() == playerIdFinal)
-                .findFirst()
-                .ifPresent(mutant -> {
-                    int defenderId = mutantRepo.getEquivalentDefenderId(mutant);
-                    Optional<SimpleUser> defender = userService.getSimpleUserByPlayerId(defenderId);
-
-                    // TODO
-                    request.setAttribute("equivDefender", defender.orElse(null));
-                    request.setAttribute("equivMutant", mutant);
-                    request.setAttribute("openEquivalenceDuel", true);
-                });
+        // check is there is a pending equivalence duel for the user and add the parameters for the duel
+        // to the request
+        final boolean hasOpenEquivDuels = gameManagingUtils.prepareOpenEquivDuels(game, playerId, request);
 
         request.setAttribute("game", game);
-        request.setAttribute("playerId", playerIdFinal);
+        request.setAttribute("playerId", playerId);
 
-        final boolean hasOpenEquivDuels = !game.getMutantsMarkedEquivalentPending().isEmpty();
         final String jspPath = isGameClosed
                 ? (hasOpenEquivDuels ? Constants.CLOSING_VIEW_JSP : Constants.BATTLEGROUND_DETAILS_VIEW_JSP)
                 : Constants.BATTLEGROUND_GAME_VIEW_JSP;
