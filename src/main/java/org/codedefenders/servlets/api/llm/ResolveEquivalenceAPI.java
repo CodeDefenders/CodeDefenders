@@ -134,19 +134,19 @@ public class ResolveEquivalenceAPI extends APIServlet {
 
     private void acceptEquivalence(HttpServletRequest request, HttpServletResponse response,
             MultiplayerGame game, Mutant equivMutant) throws IOException {
-        var result = gameManagingUtils.acceptBattlegroundEquivalence(game, login.getUserId(), equivMutant);
+        gameManagingUtils.acceptBattlegroundEquivalence(game, login.getUserId(), equivMutant);
         var messages = new ArrayList<String>();
         var i18n = i18nService.getI18n(request);
 
-        if (result.mutantKillable()) {
-            messages.add(i18n.tr(Constants.MUTANT_ACCEPTED_EQUIVALENT_MESSAGE_KILLABLE));
-            writeResponse(response, HttpServletResponse.SC_OK,
-                    new AcceptEquivalenceResponseDTO(true, messages));
-        } else {
+        //if (result.mutantKillable()) {
+        //    messages.add(i18n.tr(Constants.MUTANT_ACCEPTED_EQUIVALENT_MESSAGE_KILLABLE));
+        //    writeResponse(response, HttpServletResponse.SC_OK,
+        //            new AcceptEquivalenceResponseDTO(true, messages));
+        //} else {
             messages.add(i18n.tr(Constants.MUTANT_ACCEPTED_EQUIVALENT_MESSAGE));
             writeResponse(response, HttpServletResponse.SC_OK,
                     new AcceptEquivalenceResponseDTO(false, null));
-        }
+        //}
     }
 
     private void rejectEquivalence(HttpServletRequest request, HttpServletResponse response,

@@ -858,21 +858,15 @@ public class GameManagingUtils implements IGameManagingUtils {
         REJECT
     }
 
-    public AcceptBattlegroundEquivalenceResult acceptBattlegroundEquivalence(
+    public void acceptBattlegroundEquivalence(
             AbstractGame game, int userId, Mutant equivMutant) {
         SimpleUser user = userService.getSimpleUserById(userId)
                 .orElseThrow(() -> new IllegalArgumentException("User must exist."));
 
         // Here we check if the accepted equivalence is "possibly" equivalent
-        boolean isMutantKillable = gameService.isMutantKillableByOtherTests(equivMutant);
-
+        //boolean isMutantKillable = gameService.isMutantKillableByOtherTests(equivMutant);
         String notification = String.format("%s accepts that their mutant %d is equivalent",
                 user.getName(), equivMutant.getId());
-        if (isMutantKillable) {
-            logger.warn("Mutant {} was accepted as equivalence but it is killable", equivMutant.getId());
-            notification = notification + " " +
-                    " However, the mutant was killable! You can view an example for a killing test in the mutant accordion.";
-        }
 
         // At this point, we were not able to kill the mutant will all the covering
         // tests on the same class from different games
@@ -898,19 +892,9 @@ public class GameManagingUtils implements IGameManagingUtils {
         ede.setDefenderWon();
         notificationService.post(ede);
 
-        // Notify the defender which triggered the duel about it!
-        if (isMutantKillable) {
-            notification = user.getName() + " accepts that the mutant " + equivMutant.getId()
-                    + "that you claimed equivalent is equivalent, but that mutant was killable.";
-            Event notifDefenderEquiv = new Event(-1, game.getId(), defenderUserId.orElse(0), notification,
-                    EventType.GAME_MESSAGE_DEFENDER, EventStatus.GAME,
-                    new Timestamp(System.currentTimeMillis()));
-            eventDAO.insert(notifDefenderEquiv);
-        }
+
 
         liveFeedback.notifyPlayersOnMutantUpdated(game, equivMutant);
-
-        return new AcceptBattlegroundEquivalenceResult(isMutantKillable);
     }
 
     // TODO: Use submit-test result + extra info
