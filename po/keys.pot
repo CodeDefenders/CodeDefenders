@@ -2663,191 +2663,191 @@ msgstr "Successfully left classroom."
 msgid "Class upload is disabled."
 msgstr "Class upload is disabled."
 
-#: src/main/java/org/codedefenders/servlets/ClassUploadManager.java:226
+#: src/main/java/org/codedefenders/servlets/ClassUploadManager.java:227
 msgid "Class upload failed. Alias must not contain whitespaces or special characters."
 msgstr "Class upload failed. Alias must not contain whitespaces or special characters."
 
-#: src/main/java/org/codedefenders/servlets/ClassUploadManager.java:274
+#: src/main/java/org/codedefenders/servlets/ClassUploadManager.java:278
 msgid "Class upload failed. File content for {0} could not be read. Please try again."
 msgstr "Class upload failed. File content for {0} could not be read. Please try again."
 
-#: src/main/java/org/codedefenders/servlets/ClassUploadManager.java:286
+#: src/main/java/org/codedefenders/servlets/ClassUploadManager.java:290
 msgid "Class upload failed. Multiple classes under test uploaded."
 msgstr "Class upload failed. Multiple classes under test uploaded."
 
-#: src/main/java/org/codedefenders/servlets/ClassUploadManager.java:297
+#: src/main/java/org/codedefenders/servlets/ClassUploadManager.java:301
 msgid "Class upload failed. Multiple dependency ZIP files uploaded."
 msgstr "Class upload failed. Multiple dependency ZIP files uploaded."
 
-#: src/main/java/org/codedefenders/servlets/ClassUploadManager.java:309
+#: src/main/java/org/codedefenders/servlets/ClassUploadManager.java:313
 msgid "Class upload failed. Multiple mutant ZIP files uploaded."
 msgstr "Class upload failed. Multiple mutant ZIP files uploaded."
 
-#: src/main/java/org/codedefenders/servlets/ClassUploadManager.java:320
+#: src/main/java/org/codedefenders/servlets/ClassUploadManager.java:324
 msgid "Class upload failed. Multiple test ZIP files uploaded."
 msgstr "Class upload failed. Multiple test ZIP files uploaded."
 
-#: src/main/java/org/codedefenders/servlets/ClassUploadManager.java:335
+#: src/main/java/org/codedefenders/servlets/ClassUploadManager.java:339
 msgid "Class upload failed. No class under test uploaded."
 msgstr "Class upload failed. No class under test uploaded."
 
-#: src/main/java/org/codedefenders/servlets/ClassUploadManager.java:345
+#: src/main/java/org/codedefenders/servlets/ClassUploadManager.java:349
 msgid "Class upload failed. The class under test must be a .java file."
 msgstr "Class upload failed. The class under test must be a .java file."
 
-#: src/main/java/org/codedefenders/servlets/ClassUploadManager.java:352
+#: src/main/java/org/codedefenders/servlets/ClassUploadManager.java:356
 msgid "Class upload failed. {0} is a reserved class name, please rename your Java class."
 msgstr "Class upload failed. {0} is a reserved class name, please rename your Java class."
 
-#: src/main/java/org/codedefenders/servlets/ClassUploadManager.java:364
+#: src/main/java/org/codedefenders/servlets/ClassUploadManager.java:368
 msgid "Class upload failed. Given alias is already used."
 msgstr "Class upload failed. Given alias is already used."
 
-#: src/main/java/org/codedefenders/servlets/ClassUploadManager.java:376
+#: src/main/java/org/codedefenders/servlets/ClassUploadManager.java:380
 msgid "Class upload failed due to a file error. Please contact an admin and show them this message. Or try a different class alias."
 msgstr "Class upload failed due to a file error. Please contact an admin and show them this message. Or try a different class alias."
 
-#: src/main/java/org/codedefenders/servlets/ClassUploadManager.java:392
+#: src/main/java/org/codedefenders/servlets/ClassUploadManager.java:396
 msgid "Class upload failed. Internal error. Sorry about that!"
 msgstr "Class upload failed. Internal error. Sorry about that!"
 
-#: src/main/java/org/codedefenders/servlets/ClassUploadManager.java:405
+#: src/main/java/org/codedefenders/servlets/ClassUploadManager.java:409
 msgid "Class upload failed. Could not compile {0}!\n{1}"
 msgstr "Class upload failed. Could not compile {0}!\n{1}"
 
-#: src/main/java/org/codedefenders/servlets/ClassUploadManager.java:415
+#: src/main/java/org/codedefenders/servlets/ClassUploadManager.java:419
 msgid "Class upload failed. Internal error. Sorry about that!"
 msgstr "Class upload failed. Internal error. Sorry about that!"
 
-#: src/main/java/org/codedefenders/servlets/ClassUploadManager.java:427
+#: src/main/java/org/codedefenders/servlets/ClassUploadManager.java:431
 msgid "Class upload failed. Dependencies must be provided in a .zip file."
 msgstr "Class upload failed. Dependencies must be provided in a .zip file."
 
-#: src/main/java/org/codedefenders/servlets/ClassUploadManager.java:440
+#: src/main/java/org/codedefenders/servlets/ClassUploadManager.java:444
 msgid "Class upload failed. Failed to extract dependencies ZIP file."
 msgstr "Class upload failed. Failed to extract dependencies ZIP file."
 
-#: src/main/java/org/codedefenders/servlets/ClassUploadManager.java:454
+#: src/main/java/org/codedefenders/servlets/ClassUploadManager.java:458
 msgid "Class upload failed. Dependency must be a .java file."
 msgstr "Class upload failed. Dependency must be a .java file."
 
-#: src/main/java/org/codedefenders/servlets/ClassUploadManager.java:460
+#: src/main/java/org/codedefenders/servlets/ClassUploadManager.java:464
 msgid "Class upload failed. Internal error. Sorry about that!"
 msgstr "Class upload failed. Internal error. Sorry about that!"
 
-#: src/main/java/org/codedefenders/servlets/ClassUploadManager.java:474
+#: src/main/java/org/codedefenders/servlets/ClassUploadManager.java:478
 msgid "Class upload failed. No valid package declaration found in dependency file {0}"
 msgstr "Class upload failed. No valid package declaration found in dependency file {0}"
 
-#: src/main/java/org/codedefenders/servlets/ClassUploadManager.java:482
+#: src/main/java/org/codedefenders/servlets/ClassUploadManager.java:486
 msgid "Class upload failed. Internal error. Sorry about that!"
 msgstr "Class upload failed. Internal error. Sorry about that!"
 
-#: src/main/java/org/codedefenders/servlets/ClassUploadManager.java:497
+#: src/main/java/org/codedefenders/servlets/ClassUploadManager.java:501
 msgid "Class upload failed. Could not compile {0}!\n{1}"
 msgstr "Class upload failed. Could not compile {0}!\n{1}"
 
-#: src/main/java/org/codedefenders/servlets/ClassUploadManager.java:506
+#: src/main/java/org/codedefenders/servlets/ClassUploadManager.java:510
 msgid "Class upload failed. Internal error. Sorry about that!"
 msgstr "Class upload failed. Internal error. Sorry about that!"
 
-#: src/main/java/org/codedefenders/servlets/ClassUploadManager.java:518
+#: src/main/java/org/codedefenders/servlets/ClassUploadManager.java:522
 msgid "Class upload failed. Internal error. Sorry about that!"
 msgstr "Class upload failed. Internal error. Sorry about that!"
 
-#: src/main/java/org/codedefenders/servlets/ClassUploadManager.java:538
+#: src/main/java/org/codedefenders/servlets/ClassUploadManager.java:542
 msgid "Class upload failed. Internal error. Sorry about that!"
 msgstr "Class upload failed. Internal error. Sorry about that!"
 
-#: src/main/java/org/codedefenders/servlets/ClassUploadManager.java:552
+#: src/main/java/org/codedefenders/servlets/ClassUploadManager.java:556
 msgid "Class upload failed. Internal error. Sorry about that!"
 msgstr "Class upload failed. Internal error. Sorry about that!"
 
-#: src/main/java/org/codedefenders/servlets/ClassUploadManager.java:579
+#: src/main/java/org/codedefenders/servlets/ClassUploadManager.java:583
 msgid "Class upload successful."
 msgstr "Class upload successful."
 
-#: src/main/java/org/codedefenders/servlets/ClassUploadManager.java:648
+#: src/main/java/org/codedefenders/servlets/ClassUploadManager.java:655
 msgid "Class upload failed. Mutants must be provided in a .zip file."
 msgstr "Class upload failed. Mutants must be provided in a .zip file."
 
-#: src/main/java/org/codedefenders/servlets/ClassUploadManager.java:659
+#: src/main/java/org/codedefenders/servlets/ClassUploadManager.java:666
 msgid "Class upload failed. Failed to extract mutants ZIP file."
 msgstr "Class upload failed. Failed to extract mutants ZIP file."
 
-#: src/main/java/org/codedefenders/servlets/ClassUploadManager.java:672
+#: src/main/java/org/codedefenders/servlets/ClassUploadManager.java:679
 msgid "Class upload failed. Mutant must be a .java file."
 msgstr "Class upload failed. Mutant must be a .java file."
 
-#: src/main/java/org/codedefenders/servlets/ClassUploadManager.java:679
+#: src/main/java/org/codedefenders/servlets/ClassUploadManager.java:686
 msgid "Class upload failed. Mutants must have same class name as class under test!"
 msgstr "Class upload failed. Mutants must have same class name as class under test!"
 
-#: src/main/java/org/codedefenders/servlets/ClassUploadManager.java:685
+#: src/main/java/org/codedefenders/servlets/ClassUploadManager.java:692
 msgid "Class upload failed. Internal error. Sorry about that!"
 msgstr "Class upload failed. Internal error. Sorry about that!"
 
-#: src/main/java/org/codedefenders/servlets/ClassUploadManager.java:699
+#: src/main/java/org/codedefenders/servlets/ClassUploadManager.java:706
 msgid "Class upload failed. Internal error. Sorry about that!"
 msgstr "Class upload failed. Internal error. Sorry about that!"
 
-#: src/main/java/org/codedefenders/servlets/ClassUploadManager.java:711
+#: src/main/java/org/codedefenders/servlets/ClassUploadManager.java:718
 msgid "Class upload failed. Could not compile mutant {0}!\n{1}"
 msgstr "Class upload failed. Could not compile mutant {0}!\n{1}"
 
-#: src/main/java/org/codedefenders/servlets/ClassUploadManager.java:721
+#: src/main/java/org/codedefenders/servlets/ClassUploadManager.java:728
 msgid "Class upload failed. Internal error. Sorry about that!"
 msgstr "Class upload failed. Internal error. Sorry about that!"
 
-#: src/main/java/org/codedefenders/servlets/ClassUploadManager.java:735
+#: src/main/java/org/codedefenders/servlets/ClassUploadManager.java:742
 msgid "Class upload failed. Could not compile mutant {0}!\n{1}"
 msgstr "Class upload failed. Could not compile mutant {0}!\n{1}"
 
-#: src/main/java/org/codedefenders/servlets/ClassUploadManager.java:745
+#: src/main/java/org/codedefenders/servlets/ClassUploadManager.java:752
 msgid "Class upload failed. Internal error. Sorry about that!"
 msgstr "Class upload failed. Internal error. Sorry about that!"
 
-#: src/main/java/org/codedefenders/servlets/ClassUploadManager.java:760
+#: src/main/java/org/codedefenders/servlets/ClassUploadManager.java:767
 msgid "Class upload failed. Seems like you uploaded two identical mutants."
 msgstr "Class upload failed. Seems like you uploaded two identical mutants."
 
-#: src/main/java/org/codedefenders/servlets/ClassUploadManager.java:799
+#: src/main/java/org/codedefenders/servlets/ClassUploadManager.java:806
 msgid "Class upload failed. The tests must be provided in a .zip file."
 msgstr "Class upload failed. The tests must be provided in a .zip file."
 
-#: src/main/java/org/codedefenders/servlets/ClassUploadManager.java:810
+#: src/main/java/org/codedefenders/servlets/ClassUploadManager.java:817
 msgid "Class upload failed. Failed to extract tests ZIP file."
 msgstr "Class upload failed. Failed to extract tests ZIP file."
 
-#: src/main/java/org/codedefenders/servlets/ClassUploadManager.java:823
+#: src/main/java/org/codedefenders/servlets/ClassUploadManager.java:830
 msgid "Class upload failed. The tests files must be .java file."
 msgstr "Class upload failed. The tests files must be .java file."
 
-#: src/main/java/org/codedefenders/servlets/ClassUploadManager.java:829
+#: src/main/java/org/codedefenders/servlets/ClassUploadManager.java:836
 msgid "Class upload failed. Internal error. Sorry about that!"
 msgstr "Class upload failed. Internal error. Sorry about that!"
 
-#: src/main/java/org/codedefenders/servlets/ClassUploadManager.java:840
+#: src/main/java/org/codedefenders/servlets/ClassUploadManager.java:847
 msgid "Class upload failed. Could not store java file of test class {0}"
 msgstr "Class upload failed. Could not store java file of test class {0}"
 
-#: src/main/java/org/codedefenders/servlets/ClassUploadManager.java:850
+#: src/main/java/org/codedefenders/servlets/ClassUploadManager.java:857
 msgid "Class upload failed. Could not compile test {0}!\n{1}"
 msgstr "Class upload failed. Could not compile test {0}!\n{1}"
 
-#: src/main/java/org/codedefenders/servlets/ClassUploadManager.java:857
+#: src/main/java/org/codedefenders/servlets/ClassUploadManager.java:864
 msgid "Class upload failed. Internal error. Sorry about that!"
 msgstr "Class upload failed. Internal error. Sorry about that!"
 
-#: src/main/java/org/codedefenders/servlets/ClassUploadManager.java:871
+#: src/main/java/org/codedefenders/servlets/ClassUploadManager.java:878
 msgid "Class upload failed. Test {0} failed"
 msgstr "Class upload failed. Test {0} failed"
 
-#: src/main/java/org/codedefenders/servlets/ClassUploadManager.java:882
+#: src/main/java/org/codedefenders/servlets/ClassUploadManager.java:889
 msgid "Class upload failed. Internal error. Sorry about that!"
 msgstr "Class upload failed. Internal error. Sorry about that!"
 
-#: src/main/java/org/codedefenders/servlets/ClassUploadManager.java:896
+#: src/main/java/org/codedefenders/servlets/ClassUploadManager.java:903
 msgid "Class upload failed. Internal error. Sorry about that!"
 msgstr "Class upload failed. Internal error. Sorry about that!"
 
@@ -2975,79 +2975,79 @@ msgstr "Could not save your feedback. Please try again later!"
 msgid "Game History"
 msgstr "Game History"
 
-#: src/main/java/org/codedefenders/servlets/games/battleground/MultiplayerGameManager.java:385
+#: src/main/java/org/codedefenders/servlets/games/battleground/MultiplayerGameManager.java:397
 msgid "Parameter 'test' is missing."
 msgstr "Parameter 'test' is missing."
 
-#: src/main/java/org/codedefenders/servlets/games/battleground/MultiplayerGameManager.java:395
+#: src/main/java/org/codedefenders/servlets/games/battleground/MultiplayerGameManager.java:407
 msgid "You cannot submit a test without specifying a line to cover."
 msgstr "You cannot submit a test without specifying a line to cover."
 
-#: src/main/java/org/codedefenders/servlets/games/battleground/MultiplayerGameManager.java:402
+#: src/main/java/org/codedefenders/servlets/games/battleground/MultiplayerGameManager.java:414
 msgid "User is not a player in the game."
 msgstr "User is not a player in the game."
 
-#: src/main/java/org/codedefenders/servlets/games/battleground/MultiplayerGameManager.java:408
+#: src/main/java/org/codedefenders/servlets/games/battleground/MultiplayerGameManager.java:420
 msgid "Can only submit tests if you are an Defender!"
 msgstr "Can only submit tests if you are an Defender!"
 
-#: src/main/java/org/codedefenders/servlets/games/battleground/MultiplayerGameManager.java:490
+#: src/main/java/org/codedefenders/servlets/games/battleground/MultiplayerGameManager.java:502
 msgid "Parameter 'mutant' is missing."
 msgstr "Parameter 'mutant' is missing."
 
-#: src/main/java/org/codedefenders/servlets/games/battleground/MultiplayerGameManager.java:506
+#: src/main/java/org/codedefenders/servlets/games/battleground/MultiplayerGameManager.java:518
 msgid "User is not a player in the game."
 msgstr "User is not a player in the game."
 
-#: src/main/java/org/codedefenders/servlets/games/battleground/MultiplayerGameManager.java:512
+#: src/main/java/org/codedefenders/servlets/games/battleground/MultiplayerGameManager.java:524
 msgid "Can only submit mutants if you are an Attacker."
 msgstr "Can only submit mutants if you are an Attacker."
 
-#: src/main/java/org/codedefenders/servlets/games/battleground/MultiplayerGameManager.java:543
+#: src/main/java/org/codedefenders/servlets/games/battleground/MultiplayerGameManager.java:555
 msgid "Error submitting the mutant: data too long. Maybe you made too many changes?"
 msgstr "Error submitting the mutant: data too long. Maybe you made too many changes?"
 
-#: src/main/java/org/codedefenders/servlets/games/battleground/MultiplayerGameManager.java:545
+#: src/main/java/org/codedefenders/servlets/games/battleground/MultiplayerGameManager.java:557
 msgid "Database error while saving the mutant."
 msgstr "Database error while saving the mutant."
 
-#: src/main/java/org/codedefenders/servlets/games/battleground/MultiplayerGameManager.java:601
+#: src/main/java/org/codedefenders/servlets/games/battleground/MultiplayerGameManager.java:613
 msgid "User is not a player in the game."
 msgstr "User is not a player in the game."
 
-#: src/main/java/org/codedefenders/servlets/games/battleground/MultiplayerGameManager.java:606
+#: src/main/java/org/codedefenders/servlets/games/battleground/MultiplayerGameManager.java:618
 msgid "Can only resolve equivalence duels if you are an Attacker!"
 msgstr "Can only resolve equivalence duels if you are an Attacker!"
 
-#: src/main/java/org/codedefenders/servlets/games/battleground/MultiplayerGameManager.java:611
+#: src/main/java/org/codedefenders/servlets/games/battleground/MultiplayerGameManager.java:623
 msgid "Game {0} has finished."
 msgstr "Game {0} has finished."
 
-#: src/main/java/org/codedefenders/servlets/games/battleground/MultiplayerGameManager.java:616
+#: src/main/java/org/codedefenders/servlets/games/battleground/MultiplayerGameManager.java:628
 msgid "Mutant does not exist."
 msgstr "Mutant does not exist."
 
-#: src/main/java/org/codedefenders/servlets/games/battleground/MultiplayerGameManager.java:630
+#: src/main/java/org/codedefenders/servlets/games/battleground/MultiplayerGameManager.java:642
 msgid "Too late. The mutant was already killed and therefore proven to be not equivalent."
 msgstr "Too late. The mutant was already killed and therefore proven to be not equivalent."
 
-#: src/main/java/org/codedefenders/servlets/games/battleground/MultiplayerGameManager.java:678
+#: src/main/java/org/codedefenders/servlets/games/battleground/MultiplayerGameManager.java:723
 msgid "Additionally, your test did kill another claimed mutant!"
 msgstr "Additionally, your test did kill another claimed mutant!"
 
-#: src/main/java/org/codedefenders/servlets/games/battleground/MultiplayerGameManager.java:681
+#: src/main/java/org/codedefenders/servlets/games/battleground/MultiplayerGameManager.java:726
 msgid "Additionally, your test killed other {0} claimed mutants!"
 msgstr "Additionally, your test killed other {0} claimed mutants!"
 
-#: src/main/java/org/codedefenders/servlets/games/battleground/MultiplayerGameManager.java:714
+#: src/main/java/org/codedefenders/servlets/games/battleground/MultiplayerGameManager.java:759
 msgid "User is not a player in the game."
 msgstr "User is not a player in the game."
 
-#: src/main/java/org/codedefenders/servlets/games/battleground/MultiplayerGameManager.java:721
+#: src/main/java/org/codedefenders/servlets/games/battleground/MultiplayerGameManager.java:766
 msgid "Can only claim mutant as equivalent if you are a Defender!"
 msgstr "Can only claim mutant as equivalent if you are a Defender!"
 
-#: src/main/java/org/codedefenders/servlets/games/battleground/MultiplayerGameManager.java:727
+#: src/main/java/org/codedefenders/servlets/games/battleground/MultiplayerGameManager.java:772
 msgid "You cannot claim mutants as equivalent in this game anymore."
 msgstr "You cannot claim mutants as equivalent in this game anymore."
 
@@ -3087,23 +3087,23 @@ msgstr "The remaining time cannot be below {0} minutes."
 msgid "The new remaining duration must be at most {0} minutes."
 msgstr "The new remaining duration must be at most {0} minutes."
 
-#: src/main/java/org/codedefenders/servlets/games/GameManagingUtils.java:1193
+#: src/main/java/org/codedefenders/servlets/games/GameManagingUtils.java:1177
 msgid "Mutant has already been claimed as equivalent or killed!"
 msgstr "Mutant has already been claimed as equivalent or killed!"
 
-#: src/main/java/org/codedefenders/servlets/games/GameManagingUtils.java:1194
+#: src/main/java/org/codedefenders/servlets/games/GameManagingUtils.java:1178
 msgid "Flagged 1 mutant as equivalent!"
 msgstr "Flagged 1 mutant as equivalent!"
 
-#: src/main/java/org/codedefenders/servlets/games/GameManagingUtils.java:1195
+#: src/main/java/org/codedefenders/servlets/games/GameManagingUtils.java:1179
 msgid "Flagged {0} mutants as equivalent!"
 msgstr "Flagged {0} mutants as equivalent!"
 
-#: src/main/java/org/codedefenders/servlets/games/GameManagingUtils.java:1411
+#: src/main/java/org/codedefenders/servlets/games/GameManagingUtils.java:1395
 msgid "Your test has the following smell: {0}"
 msgstr "Your test has the following smell: {0}"
 
-#: src/main/java/org/codedefenders/servlets/games/GameManagingUtils.java:1417
+#: src/main/java/org/codedefenders/servlets/games/GameManagingUtils.java:1401
 msgid "Your test has the following smells: {0}"
 msgstr "Your test has the following smells: {0}"
 
@@ -10111,55 +10111,55 @@ msgstr "Example:"
 msgid "Upload"
 msgstr "Upload"
 
-#: src/main/webapp/jsp/upload_class_view.jsp:199
+#: src/main/webapp/jsp/upload_class_view.jsp:200
 msgid "Upload"
 msgstr "Upload"
 
-#: src/main/webapp/jsp/upload_class_view.jsp:202
+#: src/main/webapp/jsp/upload_class_view.jsp:203
 msgid "Upload and stay on this page"
 msgstr "Upload and stay on this page"
 
-#: src/main/webapp/jsp/upload_class_view.jsp:206
+#: src/main/webapp/jsp/upload_class_view.jsp:207
 msgid "Cancel"
 msgstr "Cancel"
 
-#: src/main/webapp/jsp/upload_class_view.jsp:213
+#: src/main/webapp/jsp/upload_class_view.jsp:214
 msgid "Uploaded Classes"
 msgstr "Uploaded Classes"
 
-#: src/main/webapp/jsp/upload_class_view.jsp:217
+#: src/main/webapp/jsp/upload_class_view.jsp:218
 msgid "ID"
 msgstr "ID"
 
-#: src/main/webapp/jsp/upload_class_view.jsp:218
+#: src/main/webapp/jsp/upload_class_view.jsp:219
 msgid "Class name (alias)"
 msgstr "Class name (alias)"
 
-#: src/main/webapp/jsp/upload_class_view.jsp:219
+#: src/main/webapp/jsp/upload_class_view.jsp:220
 msgid "Available dependencies/tests/mutants"
 msgstr "Available dependencies/tests/mutants"
 
-#: src/main/webapp/jsp/upload_class_view.jsp:220
+#: src/main/webapp/jsp/upload_class_view.jsp:221
 msgid "Mutation Difficulty"
 msgstr "Mutation Difficulty"
 
-#: src/main/webapp/jsp/upload_class_view.jsp:221
+#: src/main/webapp/jsp/upload_class_view.jsp:222
 msgid "Testing Difficulty"
 msgstr "Testing Difficulty"
 
-#: src/main/webapp/jsp/upload_class_view.jsp:222
+#: src/main/webapp/jsp/upload_class_view.jsp:223
 msgid "Testing Framework"
 msgstr "Testing Framework"
 
-#: src/main/webapp/jsp/upload_class_view.jsp:223
+#: src/main/webapp/jsp/upload_class_view.jsp:224
 msgid "Assertion Library"
 msgstr "Assertion Library"
 
-#: src/main/webapp/jsp/upload_class_view.jsp:272
+#: src/main/webapp/jsp/upload_class_view.jsp:273
 msgid "Showing _TOTAL_ entries"
 msgstr "Showing _TOTAL_ entries"
 
-#: src/main/webapp/jsp/upload_class_view.jsp:273
+#: src/main/webapp/jsp/upload_class_view.jsp:274
 msgid "No classes uploaded."
 msgstr "No classes uploaded."
 
@@ -11958,6 +11958,14 @@ msgstr "Your mutant {0} was claimed as being equivalent to the CUT by another pl
 #: src/main/webapp/WEB-INF/tags/game_js_init.tag:96
 msgid "Go to the duel"
 msgstr "Go to the duel"
+
+#: src/main/webapp/WEB-INF/tags/game_js_init.tag:107
+msgid "Mutant was not equivalent"
+msgstr "Mutant was not equivalent"
+
+#: src/main/webapp/WEB-INF/tags/game_js_init.tag:108
+msgid "You accepted mutant {0} as equivalent, but it was proven to be killable! Check the mutant accordion for an example test."
+msgstr "You accepted mutant {0} as equivalent, but it was proven to be killable! Check the mutant accordion for an example test."
 
 #: src/main/webapp/WEB-INF/tags/game_time.tag:43
 msgid "Change the game duration."
