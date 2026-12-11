@@ -105,20 +105,22 @@
 
             <script type="module">
                 const languageSwitch = document.getElementById("language-switch");
-                languageSwitch.addEventListener("change", function (e) {
-                    const selectedLanguage = e.target.value;
-                    const changeLanguage = !formHasChanges() || confirm('${i18n.tr(
-                        "Changing the language will reload the page and discard any unsaved changes. Do you want to continue?")}');
+                if (languageSwitch) {
+                    languageSwitch.addEventListener("change", function (e) {
+                        const selectedLanguage = e.target.value;
+                        const changeLanguage = !formHasChanges() || confirm('${i18n.tr(
+                            "Changing the language will reload the page and discard any unsaved changes. Do you want to continue?")}');
 
-                    if (changeLanguage) {
-                        const url = new URL(window.location.href);
-                        url.searchParams.set("language", selectedLanguage);
-                        window.location.href = url.toString();
-                    } else {
-                        // revert the selection back to the original language
-                        e.target.value = '${language}';
-                    }
-                });
+                        if (changeLanguage) {
+                            const url = new URL(window.location.href);
+                            url.searchParams.set("language", selectedLanguage);
+                            window.location.href = url.toString();
+                        } else {
+                            // revert the selection back to the original language
+                            e.target.value = '${language}';
+                        }
+                    });
+                }
 
                 function formHasChanges() {
                     const ts = document.querySelectorAll("#textSettings textarea");
