@@ -138,7 +138,7 @@ public class ResolveEquivalenceAPI extends APIServlet {
         gameManagingUtils.acceptBattlegroundEquivalence(game, login.getUserId(), equivMutant);
         var i18n = i18nService.getI18n(request);
         ArrayList<String> messages = new ArrayList<>();
-        
+
         if (gameService.isMutantKillableByOtherTests(equivMutant)) {
             messages.add(i18n.tr(Constants.MUTANT_ACCEPTED_EQUIVALENT_MESSAGE_KILLABLE));
             writeResponse(response, HttpServletResponse.SC_OK,

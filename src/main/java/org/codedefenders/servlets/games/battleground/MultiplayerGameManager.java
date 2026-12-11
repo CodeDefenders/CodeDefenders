@@ -187,6 +187,12 @@ public class MultiplayerGameManager extends HttpServlet {
     }
 
     @Override
+    public void init() throws ServletException {
+        super.init();
+        acceptEquivalenceExecutor = executorServiceProvider.createExecutorService("equivalence_accepter", 1);
+    }
+
+    @Override
     protected void doGet(HttpServletRequest request, HttpServletResponse response)
             throws ServletException, IOException {
         MultiplayerGame game = gameProducer.getMultiplayerGame();
@@ -651,14 +657,11 @@ public class MultiplayerGameManager extends HttpServlet {
 
 
         if ("accept".equals(resolveAction)) {
-            if (acceptEquivalenceExecutor == null) {
-                acceptEquivalenceExecutor = executorServiceProvider.createExecutorService("equivalence_accepter", 1);
-            }
             SimpleUser attacker = userService.getSimpleUserById(login.getUserId())
                     .orElseThrow(() -> new IllegalArgumentException("Attacker user must exist"));
             SimpleUser defender = userService.getSimpleUserById(equivMutant.getCreatorId())
                     .orElseThrow(() -> new IllegalArgumentException("Defender user must exist"));
-            CompletableFuture.runAsync(
+            acceptEquivalenceExecutor.execute(
                     () -> {
                         try {
                             boolean isMutantKillable = gameService.isMutantKillableByOtherTests(equivMutant);
@@ -670,22 +673,24 @@ public class MultiplayerGameManager extends HttpServlet {
                                         equivMutant.getId()
                                 ));
 
+                                // Notify the defender which triggered the duel about it!
+                                String defenderNotification = defender.getName() + " accepts that the mutant "
+                                        + equivMutant.getId()
+                                        + "that you claimed equivalent is equivalent, but that mutant was killable.";
+                                Event notifDefenderEquiv = new Event(-1, game.getId(), defender.getId(),
+                                        defenderNotification,
+                                        EventType.GAME_MESSAGE_DEFENDER, EventStatus.GAME,
+                                        new Timestamp(System.currentTimeMillis()));
+                                eventDAO.insert(notifDefenderEquiv);
+
                                 logger.warn("Mutant {} was accepted as equivalent but it is killable", equivMutant.getId());
                             }
-
-                            // Notify the defender which triggered the duel about it!
-                            String defenderNotification = defender.getName() + " accepts that the mutant " + equivMutant.getId()
-                                    + "that you claimed equivalent is equivalent, but that mutant was killable.";
-                            Event notifDefenderEquiv = new Event(-1, game.getId(), defender.getId(), defenderNotification,
-                                    EventType.GAME_MESSAGE_DEFENDER, EventStatus.GAME,
-                                    new Timestamp(System.currentTimeMillis()));
-                            eventDAO.insert(notifDefenderEquiv);
-
                         } catch (Exception e) {
-                            logger.error(e.getMessage());
+                            logger.error("Error when checking for tests after a mutant was declared equivalent: {} ",
+                                    e.getMessage());
                             throw new RuntimeException(e);
                         }
-                    }, acceptEquivalenceExecutor);
+                    });
             gameManagingUtils.acceptBattlegroundEquivalence(
                     game, attacker.getId(), equivMutant);
             messages.add(Constants.MUTANT_ACCEPTED_EQUIVALENT_MESSAGE);

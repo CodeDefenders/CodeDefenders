@@ -848,11 +848,6 @@ public class GameManagingUtils implements IGameManagingUtils {
         return CanUserResolveEquivalenceResult.YES;
     }
 
-    public record AcceptBattlegroundEquivalenceResult(
-            boolean mutantKillable
-    ) {
-    }
-
     public enum ResolveBattlegroundEquivalenceAction {
         ACCEPT,
         REJECT
