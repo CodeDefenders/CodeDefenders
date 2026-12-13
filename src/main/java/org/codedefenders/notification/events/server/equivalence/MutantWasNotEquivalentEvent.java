@@ -18,13 +18,10 @@
  */
 package org.codedefenders.notification.events.server.equivalence;
 
-import org.codedefenders.notification.events.server.ServerEvent;
-
-import com.google.gson.annotations.Expose;
-
 /**
  * Send a notification to the attacker if they accepted a mutant as equivalent, but it was proven
- * not to be equivalent.
+ * not to be equivalent. This is independent of the actual result of the equivalence duel and has not
+ * impact on scoring.
  */
 public class MutantWasNotEquivalentEvent extends EquivalenceDuelEvent {
 
