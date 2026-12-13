@@ -101,5 +101,13 @@
                 });
             }
         });
+
+        socket.register('equivalence.MutantWasNotEquivalentEvent', event => {
+            ShowToasts.showToast({
+                title: "${i18n.tr('Mutant was not equivalent')}",
+                body: "${i18n.tr('You accepted mutant {0} as equivalent, but it was proven to be killable! Check the mutant accordion for an example test.')}".replaceAll("{0}", event.mutantId)
+            })
+        })
+
     })();
 </script>

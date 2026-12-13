@@ -24,6 +24,8 @@ import java.util.Arrays;
 import java.util.List;
 import java.util.Optional;
 import java.util.Set;
+import java.util.concurrent.CompletableFuture;
+import java.util.concurrent.ExecutorService;
 import java.util.stream.Collectors;
 
 import jakarta.inject.Inject;
@@ -40,6 +42,7 @@ import org.codedefenders.beans.message.MessagesBean;
 import org.codedefenders.configuration.Configuration;
 import org.codedefenders.database.EventDAO;
 import org.codedefenders.database.UncheckedSQLException;
+import org.codedefenders.dto.SimpleUser;
 import org.codedefenders.execution.AntRunner.ExecutionLimitException;
 import org.codedefenders.game.AbstractGame;
 import org.codedefenders.game.GameState;
@@ -54,6 +57,8 @@ import org.codedefenders.model.Event;
 import org.codedefenders.model.EventStatus;
 import org.codedefenders.model.EventType;
 import org.codedefenders.notification.LiveFeedback;
+import org.codedefenders.notification.events.server.equivalence.MutantWasNotEquivalentEvent;
+import org.codedefenders.notification.impl.NotificationService;
 import org.codedefenders.persistence.database.GameRepository;
 import org.codedefenders.persistence.database.IntentionRepository;
 import org.codedefenders.persistence.database.MutantRepository;
@@ -69,6 +74,7 @@ import org.codedefenders.servlets.util.ServletUtils;
 import org.codedefenders.util.Constants;
 import org.codedefenders.util.Paths;
 import org.codedefenders.util.URLUtils;
+import org.codedefenders.util.concurrent.ExecutorServiceProvider;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 import org.xnap.commons.i18n.I18n;
@@ -162,6 +168,12 @@ public class MultiplayerGameManager extends HttpServlet {
     private GameService gameService;
     @Inject
     private LiveFeedback liveFeedback;
+    @Inject
+    private ExecutorServiceProvider executorServiceProvider;
+
+    private ExecutorService acceptEquivalenceExecutor;
+    @Inject
+    private NotificationService notificationService;
 
     @Override
     protected void service(HttpServletRequest request, HttpServletResponse response)
@@ -172,6 +184,12 @@ public class MultiplayerGameManager extends HttpServlet {
             logger.warn("Game execution rejected", e);
             ServletUtils.executionRejected(request, response, previousSubmission, messages);
         }
+    }
+
+    @Override
+    public void init() throws ServletException {
+        super.init();
+        acceptEquivalenceExecutor = executorServiceProvider.createExecutorService("equivalence_accepter", 1);
     }
 
     @Override
@@ -639,12 +657,44 @@ public class MultiplayerGameManager extends HttpServlet {
 
 
         if ("accept".equals(resolveAction)) {
-            var result = gameManagingUtils.acceptBattlegroundEquivalence(game, login.getUserId(), equivMutant);
-            if (result.mutantKillable()) {
-                messages.add(Constants.MUTANT_ACCEPTED_EQUIVALENT_MESSAGE_KILLABLE_VIEWABLE);
-            } else {
-                messages.add(Constants.MUTANT_ACCEPTED_EQUIVALENT_MESSAGE);
-            }
+            SimpleUser attacker = userService.getSimpleUserById(login.getUserId())
+                    .orElseThrow(() -> new IllegalArgumentException("Attacker user must exist"));
+            SimpleUser defender = userService.getSimpleUserById(equivMutant.getCreatorId())
+                    .orElseThrow(() -> new IllegalArgumentException("Defender user must exist"));
+            acceptEquivalenceExecutor.execute(
+                    () -> {
+                        try {
+                            boolean isMutantKillable = gameService.isMutantKillableByOtherTests(equivMutant);
+                            if (isMutantKillable) {
+                                notificationService.post(new MutantWasNotEquivalentEvent(
+                                        defender.getId(),
+                                        attacker.getId(),
+                                        gameId,
+                                        equivMutant.getId()
+                                ));
+
+                                // Notify the defender which triggered the duel about it!
+                                String defenderNotification = defender.getName() + " accepts that the mutant "
+                                        + equivMutant.getId()
+                                        + "that you claimed equivalent is equivalent, but that mutant was killable.";
+                                Event notifDefenderEquiv = new Event(-1, game.getId(), defender.getId(),
+                                        defenderNotification,
+                                        EventType.GAME_MESSAGE_DEFENDER, EventStatus.GAME,
+                                        new Timestamp(System.currentTimeMillis()));
+                                eventDAO.insert(notifDefenderEquiv);
+
+                                logger.warn("Mutant {} was accepted as equivalent but it is killable", equivMutant.getId());
+                            }
+                        } catch (Exception e) {
+                            logger.error("Error when checking for tests after a mutant was declared equivalent: {} ",
+                                    e.getMessage());
+                            throw new RuntimeException(e);
+                        }
+                    });
+            gameManagingUtils.acceptBattlegroundEquivalence(
+                    game, attacker.getId(), equivMutant);
+            messages.add(Constants.MUTANT_ACCEPTED_EQUIVALENT_MESSAGE);
+
             response.sendRedirect(url.forPath(Paths.BATTLEGROUND_GAME) + "?gameId=" + gameId);
 
         } else if ("reject".equals(resolveAction)) {

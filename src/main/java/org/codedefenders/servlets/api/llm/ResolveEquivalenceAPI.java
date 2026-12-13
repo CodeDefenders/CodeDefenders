@@ -20,6 +20,7 @@ package org.codedefenders.servlets.api.llm;
 
 import java.io.IOException;
 import java.util.ArrayList;
+import java.util.List;
 import java.util.Optional;
 
 import jakarta.inject.Inject;
@@ -133,17 +134,16 @@ public class ResolveEquivalenceAPI extends APIServlet {
     }
 
     private void acceptEquivalence(HttpServletRequest request, HttpServletResponse response,
-            MultiplayerGame game, Mutant equivMutant) throws IOException {
-        var result = gameManagingUtils.acceptBattlegroundEquivalence(game, login.getUserId(), equivMutant);
-        var messages = new ArrayList<String>();
+                                   MultiplayerGame game, Mutant equivMutant) throws IOException {
+        gameManagingUtils.acceptBattlegroundEquivalence(game, login.getUserId(), equivMutant);
         var i18n = i18nService.getI18n(request);
+        ArrayList<String> messages = new ArrayList<>();
 
-        if (result.mutantKillable()) {
+        if (gameService.isMutantKillableByOtherTests(equivMutant)) {
             messages.add(i18n.tr(Constants.MUTANT_ACCEPTED_EQUIVALENT_MESSAGE_KILLABLE));
             writeResponse(response, HttpServletResponse.SC_OK,
                     new AcceptEquivalenceResponseDTO(true, messages));
         } else {
-            messages.add(i18n.tr(Constants.MUTANT_ACCEPTED_EQUIVALENT_MESSAGE));
             writeResponse(response, HttpServletResponse.SC_OK,
                     new AcceptEquivalenceResponseDTO(false, null));
         }
